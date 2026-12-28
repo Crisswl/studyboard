@@ -2,6 +2,8 @@
 
 **Your semester, in order.** An open-source academic planner for high school and university. It works offline, with no accounts, no subscriptions, and your data stays on your device.
 
+**[Try it on the web](https://crisswl.github.io/studyboard/)** · **[Download StudyBoard for macOS](https://github.com/Crisswl/studyboard/releases/latest)**
+
 [Versión en español](README.md) · [Contributing guide](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Changelog](CHANGELOG.md)
 
 ## Why StudyBoard

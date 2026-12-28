@@ -2,6 +2,8 @@
 
 **Tu semestre, en orden.** Planificador académico open source para bachillerato y universidad. Funciona sin conexión, sin cuentas y sin suscripciones: tus datos se quedan en tu dispositivo.
 
+**[Pruébala en la web](https://crisswl.github.io/studyboard/)** · **[Descarga StudyBoard para macOS](https://github.com/Crisswl/studyboard/releases/latest)**
+
 [English version](README.en.md) · [Guía de contribución](CONTRIBUTING.md) · [Código de conducta](CODE_OF_CONDUCT.md) · [Changelog](CHANGELOG.md)
 
 ## Por qué StudyBoard
