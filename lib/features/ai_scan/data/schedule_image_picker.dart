@@ -2,6 +2,8 @@ import 'dart:typed_data';
 
 import 'package:file_selector/file_selector.dart';
 
+import '../domain/schedule_scan.dart';
+
 /// A timetable image chosen by the user.
 class PickedScheduleImage {
   const PickedScheduleImage({
@@ -21,12 +23,17 @@ typedef ScheduleImagePicker = Future<PickedScheduleImage?> Function();
 const int maxScheduleImageBytes = 12 * 1024 * 1024;
 
 Future<PickedScheduleImage?> pickScheduleImage() async {
+  // Only formats accepted by OpenAI-compatible vision endpoints.
   const typeGroup = XTypeGroup(
     label: 'Images',
-    extensions: ['png', 'jpg', 'jpeg', 'webp', 'gif', 'bmp', 'heic'],
+    extensions: ['png', 'jpg', 'jpeg', 'webp', 'gif'],
   );
   final file = await openFile(acceptedTypeGroups: [typeGroup]);
   if (file == null) return null;
+  final length = await file.length();
+  if (length > maxScheduleImageBytes) {
+    throw const ScheduleScanException(ScheduleScanErrorKind.imageTooLarge);
+  }
   final bytes = await file.readAsBytes();
   return PickedScheduleImage(
     fileName: file.name,
@@ -36,13 +43,11 @@ Future<PickedScheduleImage?> pickScheduleImage() async {
 }
 
 String _mimeTypeFor(String fileName, String? reported) {
-  final trimmed = reported?.trim();
-  if (trimmed != null && trimmed.isNotEmpty) return trimmed;
+  final trimmed = reported?.trim().toLowerCase();
+  if (trimmed != null && trimmed.startsWith('image/')) return trimmed;
   final lower = fileName.toLowerCase();
   if (lower.endsWith('.png')) return 'image/png';
   if (lower.endsWith('.webp')) return 'image/webp';
   if (lower.endsWith('.gif')) return 'image/gif';
-  if (lower.endsWith('.bmp')) return 'image/bmp';
-  if (lower.endsWith('.heic')) return 'image/heic';
   return 'image/jpeg';
 }

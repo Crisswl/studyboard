@@ -3,6 +3,25 @@
 Todos los cambios relevantes de StudyBoard se documentan en este archivo.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y el versionado [SemVer](https://semver.org/lang/es/).
 
+## [0.4.5] - 2026-12-28
+
+Revisión de seguridad y pulido final antes de publicar.
+
+### Seguridad
+
+- **Solo HTTPS para credenciales**: la sincronización y el escaneo con IA rechazan URLs `http://` que no sean de localhost (`SyncErrorKind.insecureUrl` / `ScheduleScanErrorKind.insecureEndpoint`), de modo que el token, la clave y la imagen no viajan sin cifrar por la red. `http://localhost`, `127.0.0.1` y `::1` siguen permitidos para servidores locales.
+- **Contenedor de macOS**: el servidor local rechaza peticiones cuya cabecera `Host` no sea `127.0.0.1:<puerto>` (mitiga DNS rebinding), añade `X-Content-Type-Options: nosniff`, `Referrer-Policy: no-referrer` y `X-Frame-Options: DENY`, y solo permite descargas del origen local o de URLs `blob:`/`data:`.
+- **Servidor de sincronización de referencia**: comparación del token en tiempo constante (`hmac.compare_digest`), cabeceras `Cache-Control: no-store` y `nosniff`, validación de que el snapshot incluye `tables`, y aviso al arrancar si escucha fuera de localhost sin token.
+- **Sitio web**: `web/_headers` añade cabeceras de seguridad (`nosniff`, `Referrer-Policy`, `X-Frame-Options`, `Permissions-Policy`) e `index.html` incluye `<meta name="referrer" content="no-referrer">`.
+- **Avisos de privacidad**: las pantallas de sincronización y escaneo indican que la URL, el token y la clave se guardan sin cifrar en el dispositivo y solo se envían por HTTPS (o a localhost).
+
+### Corregido
+
+- El selector de adjuntos comprueba el tamaño del archivo antes de leerlo en memoria (límite de 10 MB) y muestra el aviso correspondiente; el selector de imágenes del escaneo hace lo mismo con el límite de 12 MB y solo acepta PNG, JPG, WebP y GIF.
+- La respuesta del modelo de IA se limita a 300 clases para no saturar el horario.
+- La cabecera de fecha de Agenda envuelve el texto para evitar desbordes con tamaños de texto grandes.
+- Versión de la app a `0.4.5+9`.
+
 ## [0.4.4] - 2026-12-28
 
 Importación local de horarios desde PDF, pensada para la programación de la BUAP y para horarios de cualquier institución.

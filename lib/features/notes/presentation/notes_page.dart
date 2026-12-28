@@ -33,11 +33,24 @@ class NotesPage extends ConsumerStatefulWidget {
 class _NotesPageState extends ConsumerState<NotesPage> {
   String? _subjectFilter;
 
+  String _attachmentErrorMessage(AttachmentValidationException error) {
+    final l10n = context.l10n;
+    return switch (error.error) {
+      AttachmentValidationError.tooLarge => l10n.notesAttachmentTooLarge,
+      AttachmentValidationError.emptyFile => l10n.notesAttachmentEmpty,
+      AttachmentValidationError.emptyName => l10n.notesAttachmentFailed,
+    };
+  }
+
   Future<void> _attach(Note note) async {
     final l10n = context.l10n;
     PickedAttachment? picked;
     try {
       picked = await ref.read(attachmentPickerProvider)();
+    } on AttachmentValidationException catch (error) {
+      if (!mounted) return;
+      showAppSnackBar(context, _attachmentErrorMessage(error), isError: true);
+      return;
     } catch (_) {
       if (!mounted) return;
       showAppSnackBar(context, l10n.notesAttachmentPickerError, isError: true);
@@ -57,12 +70,7 @@ class _NotesPageState extends ConsumerState<NotesPage> {
       showAppSnackBar(context, l10n.notesAttachmentAdded);
     } on AttachmentValidationException catch (error) {
       if (!mounted) return;
-      final message = switch (error.error) {
-        AttachmentValidationError.tooLarge => l10n.notesAttachmentTooLarge,
-        AttachmentValidationError.emptyFile => l10n.notesAttachmentEmpty,
-        AttachmentValidationError.emptyName => l10n.notesAttachmentFailed,
-      };
-      showAppSnackBar(context, message, isError: true);
+      showAppSnackBar(context, _attachmentErrorMessage(error), isError: true);
     } catch (_) {
       if (!mounted) return;
       showAppSnackBar(context, l10n.notesAttachmentFailed, isError: true);

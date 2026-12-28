@@ -2,10 +2,15 @@ import 'dart:convert';
 
 import 'schedule_scan.dart';
 
+/// Upper bound of classes accepted from a single AI response, matching the
+/// local PDF importer so a runaway reply cannot flood the schedule.
+const int maxScannedClasses = 300;
+
 /// Parses the JSON returned by the AI model into [ScannedClass] entries.
 ///
 /// Accepts a bare array, an object with a `classes`/`schedule` array, or JSON
-/// wrapped in Markdown code fences. Invalid individual entries are skipped.
+/// wrapped in Markdown code fences. Invalid individual entries are skipped and
+/// at most [maxScannedClasses] entries are returned.
 List<ScannedClass> parseScannedClasses(String content) {
   final json = _extractJson(content);
   if (json == null) return const [];
@@ -19,6 +24,7 @@ List<ScannedClass> parseScannedClasses(String content) {
   if (list == null) return const [];
   final result = <ScannedClass>[];
   for (final item in list) {
+    if (result.length >= maxScannedClasses) break;
     if (item is! Map) continue;
     final parsed = _parseItem(Map<String, dynamic>.from(item));
     if (parsed != null) result.add(parsed);

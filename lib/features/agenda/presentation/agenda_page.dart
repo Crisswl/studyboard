@@ -342,10 +342,12 @@ class _Timeline extends StatelessWidget {
             padding: const EdgeInsets.only(left: 4, bottom: 10),
             child: Row(
               children: [
-                Text(
-                  dateLabel(dates[i]),
-                  style: context.textTheme.titleSmall?.copyWith(
-                    fontWeight: FontWeight.w700,
+                Flexible(
+                  child: Text(
+                    dateLabel(dates[i]),
+                    style: context.textTheme.titleSmall?.copyWith(
+                      fontWeight: FontWeight.w700,
+                    ),
                   ),
                 ),
                 const SizedBox(width: 8),

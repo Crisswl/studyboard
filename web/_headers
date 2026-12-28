@@ -3,6 +3,11 @@
 # and flutter_bootstrap.js, so those must always be revalidated; hashed or
 # immutable-looking assets are not content-hashed by default, so keep their
 # lifetime short. The macOS wrapper ignores this file.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
 /index.html
   Cache-Control: no-cache
 /flutter_bootstrap.js

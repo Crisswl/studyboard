@@ -3,9 +3,12 @@ import 'dart:convert';
 
 import 'package:http/http.dart' as http;
 
+import '../../../core/network/endpoint_policy.dart';
+
 /// Machine-readable sync failures mapped to localized copy in the UI.
 enum SyncErrorKind {
   notConfigured,
+  insecureUrl,
   unauthorized,
   network,
   server,
@@ -37,7 +40,8 @@ abstract interface class SyncRemote {
   Future<bool> ping();
 }
 
-/// Talks to a self-hosted StudyBoard sync endpoint over HTTP(S).
+/// Talks to a self-hosted StudyBoard sync endpoint over HTTPS (plain HTTP is
+/// only accepted on loopback hosts so tokens never travel unencrypted).
 ///
 /// Protocol:
 /// - `GET <baseUrl>` returns the stored snapshot JSON, or `404` if none exists.
@@ -59,14 +63,15 @@ class HttpSyncRemote implements SyncRemote {
   final Duration timeout;
 
   Uri _endpoint() {
-    final raw = _baseUrl.trim();
-    final uri = Uri.tryParse(raw);
-    if (uri == null ||
-        !(uri.scheme == 'http' || uri.scheme == 'https') ||
-        uri.host.isEmpty) {
-      throw const SyncException(SyncErrorKind.notConfigured);
+    final uri = Uri.tryParse(_baseUrl.trim());
+    switch (checkEndpoint(uri)) {
+      case EndpointStatus.invalid:
+        throw const SyncException(SyncErrorKind.notConfigured);
+      case EndpointStatus.insecure:
+        throw const SyncException(SyncErrorKind.insecureUrl, details: 'http');
+      case EndpointStatus.allowed:
+        return uri!;
     }
-    return uri;
   }
 
   Map<String, String> _headers({bool json = false}) {

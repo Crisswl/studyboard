@@ -1,7 +1,7 @@
 /// Static app metadata shown in settings and tests.
 abstract final class AppInfo {
   static const name = 'StudyBoard';
-  static const version = '0.4.4';
+  static const version = '0.4.5';
   static const license = 'GPL-3.0-or-later';
 }
 

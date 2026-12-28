@@ -2813,7 +2813,7 @@ abstract class AppLocalizations {
   /// No description provided for @syncPrivacyBody.
   ///
   /// In es, this message translates to:
-  /// **'StudyBoard no se conecta a nada por su cuenta. Al sincronizar, se envía una copia de tus datos al servidor que configures; la clave se guarda solo en este dispositivo.'**
+  /// **'StudyBoard no se conecta a nada por su cuenta. Al sincronizar, se envía una copia de tus datos al servidor que configures. La URL y el token se guardan sin cifrar en este dispositivo y solo se envían por HTTPS (o a localhost).'**
   String get syncPrivacyBody;
 
   /// No description provided for @syncConnectionSection.
@@ -2936,6 +2936,12 @@ abstract class AppLocalizations {
   /// **'Escribe una URL http(s) válida.'**
   String get syncErrorNotConfigured;
 
+  /// No description provided for @syncErrorInsecure.
+  ///
+  /// In es, this message translates to:
+  /// **'Usa una URL https://. Solo se permite http:// en localhost.'**
+  String get syncErrorInsecure;
+
   /// No description provided for @syncErrorUnauthorized.
   ///
   /// In es, this message translates to:
@@ -3053,7 +3059,7 @@ abstract class AppLocalizations {
   /// No description provided for @scanPrivacyBody.
   ///
   /// In es, this message translates to:
-  /// **'La imagen y la clave solo se envían al endpoint que configures. La clave se guarda en este dispositivo y no se comparte con StudyBoard.'**
+  /// **'La imagen y la clave solo se envían al endpoint que configures. La clave se guarda sin cifrar en este dispositivo y solo se envía por HTTPS (o a localhost).'**
   String get scanPrivacyBody;
 
   /// No description provided for @scanConfigSection.
@@ -3205,6 +3211,12 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'El endpoint no es una URL http(s) válida.'**
   String get scanErrorInvalidEndpoint;
+
+  /// No description provided for @scanErrorInsecureEndpoint.
+  ///
+  /// In es, this message translates to:
+  /// **'Usa un endpoint https://. Solo se permite http:// en localhost.'**
+  String get scanErrorInsecureEndpoint;
 
   /// No description provided for @scanErrorImageTooLarge.
   ///

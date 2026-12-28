@@ -15,7 +15,7 @@
 
 ## Current status
 
-Version **0.4.4**: Phases 1, 2, and 3 complete, local-first with optional features that only activate through explicit setup.
+Version **0.4.5**: Phases 1, 2, and 3 complete, local-first with optional features that only activate through explicit setup.
 
 | Area | Status |
 | --- | --- |
@@ -72,7 +72,7 @@ Version **0.4.4**: Phases 1, 2, and 3 complete, local-first with optional featur
 - **Reference server**: `tools/studyboard_sync_server.py` uses only the Python standard library, stores one snapshot per URL path, and supports bearer tokens, CORS, and atomic writes. It is not a managed service: put it behind HTTPS for real use.
 - **AI schedule scanning**: configure an OpenAI-compatible endpoint, model, and your own API key (stored on this device). Choose a timetable image (up to 12 MB); the image is only sent when you press “Analyze”. Review the detected classes, remove any you do not want, and import them: missing subjects are created automatically and overlapping classes are skipped.
 - **Import schedule from PDF**: in Settings → Data, choose your institution's timetable PDF (BUAP or any other). StudyBoard extracts the text on your device, offline, and recognizes day/time class lists, BUAP schedules with day codes, and tables with Monday–Friday columns. Review the preview, pick a section if the PDF contains several, and remove any classes you do not need before importing; missing subjects are created and overlapping classes are skipped. Scanned PDFs without selectable text are pointed to “Scan schedule with AI”.
-- **Privacy of optional features**: StudyBoard does not relay or receive your AI key or synced data; they go directly to the provider or server you configure. The token and key are stored in the app's local preferences without extra encryption, so protect your device and use HTTPS.
+- **Privacy of optional features**: StudyBoard does not relay or receive your AI key or synced data; they go directly to the provider or server you configure. The token and key are stored in the app's local preferences without extra encryption, so protect your device; the app only sends credentials over HTTPS (or to `localhost`).
 
 #### Trying sync with the reference server
 
@@ -218,7 +218,7 @@ dart run build_runner build       # regenerates Drift *.g.dart files
 
 ## Privacy
 
-StudyBoard needs no connection or account and works offline. Study groups are stored only on the device. Sync and AI scanning are **optional** and only activate when you configure a server or provider and trigger an explicit action: at that point the data (or the timetable image) is sent directly to the destination you choose, with no StudyBoard intermediary. The URL, token, and API key are stored in the device's local preferences; there is no telemetry or account system.
+StudyBoard needs no connection or account and works offline. Study groups are stored only on the device. Sync and AI scanning are **optional** and only activate when you configure a server or provider and trigger an explicit action: at that point the data (or the timetable image) is sent directly to the destination you choose, with no StudyBoard intermediary. The URL, token, and API key are stored unencrypted in the device's local preferences and are only sent over HTTPS (or to `localhost`); there is no telemetry or account system.
 
 ## Roadmap
 

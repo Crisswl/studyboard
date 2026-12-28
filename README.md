@@ -15,7 +15,7 @@
 
 ## Estado actual
 
-Versión **0.4.4**: Fases 1, 2 y 3 completas, con datos locales y funciones opcionales que solo se activan con configuración explícita.
+Versión **0.4.5**: Fases 1, 2 y 3 completas, con datos locales y funciones opcionales que solo se activan con configuración explícita.
 
 | Área | Estado |
 | --- | --- |
@@ -72,7 +72,7 @@ Versión **0.4.4**: Fases 1, 2 y 3 completas, con datos locales y funciones opci
 - **Servidor de referencia**: `tools/studyboard_sync_server.py` usa solo la biblioteca estándar de Python, guarda un snapshot por ruta URL, admite token Bearer, CORS y escritura atómica. No es un servicio gestionado: para uso real, ponlo detrás de HTTPS.
 - **Escaneo de horarios con IA**: configura un endpoint compatible con OpenAI, el modelo y tu propia clave (se guardan en este dispositivo). Elige una imagen de tu horario (hasta 12 MB); la imagen solo se envía al pulsar «Analizar». Revisa las clases detectadas, quita las que no quieras e impórtalas: las materias nuevas se crean automáticamente y las clases que se solapan se omiten.
 - **Importar horario desde PDF**: en Ajustes → Datos elige el PDF del horario de tu institución (BUAP o cualquier otra). StudyBoard extrae el texto en tu dispositivo, sin conexión, y reconoce listas de clases por día y hora, programaciones de la BUAP con claves de días y tablas con columnas de lunes a viernes. Revisa la vista previa, elige la sección si el PDF trae varias y quita las clases que no necesites antes de importar; las materias nuevas se crean y las clases que se solapan se omiten. Los PDF escaneados sin texto seleccionable se derivan a «Escanear horario con IA».
-- **Privacidad de las funciones opcionales**: StudyBoard no intermedia ni recibe tu clave de IA ni tus datos sincronizados; van directamente al proveedor o servidor que configures. El token y la clave se guardan en las preferencias locales de la app, sin cifrado adicional, así que protege tu dispositivo y usa HTTPS.
+- **Privacidad de las funciones opcionales**: StudyBoard no intermedia ni recibe tu clave de IA ni tus datos sincronizados; van directamente al proveedor o servidor que configures. El token y la clave se guardan en las preferencias locales de la app, sin cifrado adicional, así que protege tu dispositivo; la app solo envía credenciales por HTTPS (o a `localhost`).
 
 #### Probar la sincronización con el servidor de referencia
 
@@ -220,7 +220,7 @@ dart run build_runner build       # regenera los archivos Drift *.g.dart
 
 ## Privacidad
 
-StudyBoard no requiere conexión ni cuenta y funciona sin conexión. Los grupos de estudio se guardan solo en el dispositivo. La sincronización y el escaneo con IA son **opcionales** y solo se activan cuando configuras un servidor o proveedor y pulsas una acción explícita: en ese momento los datos (o la imagen del horario) se envían directamente al destino que elijas, sin intermediarios de StudyBoard. La URL, el token y la clave de API se guardan en las preferencias locales del dispositivo; no hay telemetría ni cuentas.
+StudyBoard no requiere conexión ni cuenta y funciona sin conexión. Los grupos de estudio se guardan solo en el dispositivo. La sincronización y el escaneo con IA son **opcionales** y solo se activan cuando configuras un servidor o proveedor y pulsas una acción explícita: en ese momento los datos (o la imagen del horario) se envían directamente al destino que elijas, sin intermediarios de StudyBoard. La URL, el token y la clave de API se guardan sin cifrado en las preferencias locales del dispositivo y solo se envían por HTTPS (o a `localhost`); no hay telemetría ni cuentas.
 
 ## Hoja de ruta
 

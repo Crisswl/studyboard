@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import hmac
 import json
 import os
 import sys
@@ -67,10 +68,16 @@ def main() -> int:
             self.send_header("Access-Control-Allow-Headers", "Authorization, Content-Type")
             self.send_header("Access-Control-Max-Age", "86400")
 
+        def _no_store_headers(self) -> None:
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("X-Content-Type-Options", "nosniff")
+            self.send_header("Referrer-Policy", "no-referrer")
+
         def _json(self, status: int, payload: dict) -> None:
             body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
             self.send_response(status)
             self._cors()
+            self._no_store_headers()
             self.send_header("Content-Type", "application/json; charset=utf-8")
             self.send_header("Content-Length", str(len(body)))
             self.end_headers()
@@ -79,8 +86,13 @@ def main() -> int:
         def _authorized(self) -> bool:
             if not token:
                 return True
-            header = self.headers.get("Authorization", "")
-            return header.strip() == f"Bearer {token}"
+            header = self.headers.get("Authorization", "").strip()
+            expected = f"Bearer {token}"
+            # Constant-time comparison avoids leaking the token through timing.
+            return hmac.compare_digest(
+                header.encode("utf-8", "surrogateescape"),
+                expected.encode("utf-8"),
+            )
 
         def _namespace_file(self) -> Path:
             path = urlsplit(self.path).path or "/"
@@ -109,6 +121,7 @@ def main() -> int:
                 body = target.read_bytes()
             self.send_response(200)
             self._cors()
+            self._no_store_headers()
             self.send_header("Content-Type", "application/json; charset=utf-8")
             self.send_header("Content-Length", str(len(body)))
             self.end_headers()
@@ -134,7 +147,11 @@ def main() -> int:
             except json.JSONDecodeError:
                 self._json(400, {"error": "invalid_json"})
                 return
-            if not isinstance(parsed, dict) or parsed.get("format") != "studyboard-sync":
+            if (
+                not isinstance(parsed, dict)
+                or parsed.get("format") != "studyboard-sync"
+                or not isinstance(parsed.get("tables"), dict)
+            ):
                 self._json(400, {"error": "invalid_snapshot"})
                 return
             target = self._namespace_file()
@@ -162,6 +179,15 @@ def main() -> int:
         f"(data: {data_dir}, {auth})",
         flush=True,
     )
+    loopback_hosts = {"127.0.0.1", "::1", "localhost"}
+    if not token and args.host not in loopback_hosts:
+        print(
+            "WARNING: no --token set while listening beyond localhost; anyone who "
+            "can reach this address can read and overwrite snapshots. Set "
+            "--token (or STUDYBOARD_SYNC_TOKEN) and put the server behind HTTPS.",
+            file=sys.stderr,
+            flush=True,
+        )
     try:
         server.serve_forever()
     except KeyboardInterrupt:

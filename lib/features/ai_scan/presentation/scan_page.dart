@@ -71,6 +71,7 @@ class _ScanPageState extends ConsumerState<ScanPage> {
     return switch (error.kind) {
       ScheduleScanErrorKind.missingApiKey => l10n.scanErrorMissingKey,
       ScheduleScanErrorKind.invalidEndpoint => l10n.scanErrorInvalidEndpoint,
+      ScheduleScanErrorKind.insecureEndpoint => l10n.scanErrorInsecureEndpoint,
       ScheduleScanErrorKind.imageTooLarge => l10n.scanErrorImageTooLarge,
       ScheduleScanErrorKind.network => l10n.scanErrorNetwork,
       ScheduleScanErrorKind.unauthorized => l10n.scanErrorUnauthorized,
@@ -102,6 +103,9 @@ class _ScanPageState extends ConsumerState<ScanPage> {
         _image = picked;
         _classes = const [];
       });
+    } on ScheduleScanException catch (error) {
+      if (!mounted) return;
+      setState(() => _error = _messageFor(error));
     } catch (_) {
       if (!mounted) return;
       setState(() => _error = l10n.scanErrorPicker);

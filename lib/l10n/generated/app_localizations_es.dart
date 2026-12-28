@@ -1581,7 +1581,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get syncPrivacyBody =>
-      'StudyBoard no se conecta a nada por su cuenta. Al sincronizar, se envía una copia de tus datos al servidor que configures; la clave se guarda solo en este dispositivo.';
+      'StudyBoard no se conecta a nada por su cuenta. Al sincronizar, se envía una copia de tus datos al servidor que configures. La URL y el token se guardan sin cifrar en este dispositivo y solo se envían por HTTPS (o a localhost).';
 
   @override
   String get syncConnectionSection => 'Servidor de sincronización';
@@ -1651,6 +1651,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get syncErrorNotConfigured => 'Escribe una URL http(s) válida.';
 
   @override
+  String get syncErrorInsecure =>
+      'Usa una URL https://. Solo se permite http:// en localhost.';
+
+  @override
   String get syncErrorUnauthorized => 'El servidor rechazó el token.';
 
   @override
@@ -1716,7 +1720,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get scanPrivacyBody =>
-      'La imagen y la clave solo se envían al endpoint que configures. La clave se guarda en este dispositivo y no se comparte con StudyBoard.';
+      'La imagen y la clave solo se envían al endpoint que configures. La clave se guarda sin cifrar en este dispositivo y solo se envía por HTTPS (o a localhost).';
 
   @override
   String get scanConfigSection => 'Proveedor de IA';
@@ -1804,6 +1808,10 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get scanErrorInvalidEndpoint =>
       'El endpoint no es una URL http(s) válida.';
+
+  @override
+  String get scanErrorInsecureEndpoint =>
+      'Usa un endpoint https://. Solo se permite http:// en localhost.';
 
   @override
   String get scanErrorImageTooLarge => 'La imagen supera el límite de 12 MB.';

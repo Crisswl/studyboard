@@ -50,6 +50,7 @@ class _SyncPageState extends ConsumerState<SyncPage> {
     final l10n = context.l10n;
     return switch (error.kind) {
       SyncErrorKind.notConfigured => l10n.syncErrorNotConfigured,
+      SyncErrorKind.insecureUrl => l10n.syncErrorInsecure,
       SyncErrorKind.unauthorized => l10n.syncErrorUnauthorized,
       SyncErrorKind.network => l10n.syncErrorNetwork,
       SyncErrorKind.server => l10n.syncErrorServer,

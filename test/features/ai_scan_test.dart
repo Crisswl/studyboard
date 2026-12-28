@@ -98,6 +98,23 @@ Aquí tienes el horario:
       expect(parseScannedClasses('not json at all'), isEmpty);
       expect(parseScannedClasses('{"classes": "nope"}'), isEmpty);
     });
+
+    test('caps the number of parsed classes', () {
+      final content = jsonEncode({
+        'classes': [
+          for (var i = 0; i < maxScannedClasses + 50; i++)
+            {
+              'subject': 'Materia $i',
+              'weekday': 1,
+              'start': '08:00',
+              'end': '09:00',
+            },
+        ],
+      });
+      final classes = parseScannedClasses(content);
+      expect(classes, hasLength(maxScannedClasses));
+      expect(classes.last.subjectName, 'Materia ${maxScannedClasses - 1}');
+    });
   });
 
   group('OpenAiScheduleScanner', () {
@@ -245,6 +262,44 @@ Aquí tienes el horario:
         ),
         ScheduleScanErrorKind.invalidEndpoint,
       );
+      // Plain HTTP to a remote host would leak the API key and the image.
+      expect(
+        await kindFor(
+          MockClient((_) async => http.Response('', 200)),
+          endpoint: 'http://ai.example/v1',
+        ),
+        ScheduleScanErrorKind.insecureEndpoint,
+      );
+    });
+
+    test('allows plain HTTP for a local OpenAI-compatible server', () async {
+      late Uri captured;
+      final client = MockClient((request) async {
+        captured = request.url;
+        return http.Response(
+          jsonEncode({
+            'choices': [
+              {
+                'message': {
+                  'content': '{"classes":[{"subject":"Local","weekday":2,"start":"10:00","end":"11:00"}]}',
+                },
+              },
+            ],
+          }),
+          200,
+          headers: {'content-type': 'application/json; charset=utf-8'},
+        );
+      });
+      final scanner = OpenAiScheduleScanner(client: client);
+      final classes = await scanner.scan(
+        imageBytes: bytes,
+        mimeType: 'image/png',
+        endpoint: 'http://127.0.0.1:11434/v1',
+        model: 'llava',
+        apiKey: 'local',
+      );
+      expect(captured.toString(), 'http://127.0.0.1:11434/v1/chat/completions');
+      expect(classes.single.subjectName, 'Local');
     });
   });
 

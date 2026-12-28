@@ -38,7 +38,7 @@ Guía para preparar, construir y publicar StudyBoard (web, app de macOS y códig
 
 ## 2. Subir el código a GitHub
 
-El repositorio local ya está inicializado en la rama `main` con el commit inicial y la etiqueta `v0.4.4`:
+El repositorio local ya está inicializado en la rama `main` con la etiqueta `v0.4.5`:
 
 ```bash
 # Crea primero el repositorio vacío en GitHub (o con `gh repo create`).
@@ -67,8 +67,8 @@ git push origin --tags
 Para publicar una versión:
 
 ```bash
-git tag -a v0.4.4 -m "StudyBoard 0.4.4"
-git push origin v0.4.4
+git tag -a v0.4.5 -m "StudyBoard 0.4.5"
+git push origin v0.4.5
 ```
 
 La Release incluye:

@@ -1567,7 +1567,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get syncPrivacyBody =>
-      'StudyBoard never connects to anything on its own. When you sync, a copy of your data is sent to the server you configure; the token stays only on this device.';
+      'StudyBoard never connects to anything on its own. When you sync, a copy of your data is sent to the server you configure. The URL and token are stored unencrypted on this device and are only sent over HTTPS (or to localhost).';
 
   @override
   String get syncConnectionSection => 'Sync server';
@@ -1635,6 +1635,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get syncErrorNotConfigured => 'Enter a valid http(s) URL.';
 
   @override
+  String get syncErrorInsecure =>
+      'Use an https:// URL. Plain http:// is only allowed on localhost.';
+
+  @override
   String get syncErrorUnauthorized => 'The server rejected the token.';
 
   @override
@@ -1697,7 +1701,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get scanPrivacyBody =>
-      'The image and key are only sent to the endpoint you configure. The key is stored on this device and is not shared with StudyBoard.';
+      'The image and key are only sent to the endpoint you configure. The key is stored unencrypted on this device and is only sent over HTTPS (or to localhost).';
 
   @override
   String get scanConfigSection => 'AI provider';
@@ -1784,6 +1788,10 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get scanErrorInvalidEndpoint =>
       'The endpoint is not a valid http(s) URL.';
+
+  @override
+  String get scanErrorInsecureEndpoint =>
+      'Use an https:// endpoint. Plain http:// is only allowed on localhost.';
 
   @override
   String get scanErrorImageTooLarge => 'The image exceeds the 12 MB limit.';

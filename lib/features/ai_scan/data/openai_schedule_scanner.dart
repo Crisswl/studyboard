@@ -4,6 +4,7 @@ import 'dart:typed_data';
 
 import 'package:http/http.dart' as http;
 
+import '../../../core/network/endpoint_policy.dart';
 import '../domain/scan_result_parser.dart';
 import '../domain/schedule_scan.dart';
 import '../domain/schedule_scanner.dart';
@@ -132,12 +133,18 @@ class OpenAiScheduleScanner implements ScheduleScanner {
         ? raw
         : '$raw/chat/completions';
     final uri = Uri.tryParse(full);
-    if (uri == null ||
-        !(uri.scheme == 'http' || uri.scheme == 'https') ||
-        uri.host.isEmpty) {
-      throw const ScheduleScanException(ScheduleScanErrorKind.invalidEndpoint);
+    switch (checkEndpoint(uri)) {
+      case EndpointStatus.invalid:
+        throw const ScheduleScanException(
+          ScheduleScanErrorKind.invalidEndpoint,
+        );
+      case EndpointStatus.insecure:
+        throw const ScheduleScanException(
+          ScheduleScanErrorKind.insecureEndpoint,
+        );
+      case EndpointStatus.allowed:
+        return uri!;
     }
-    return uri;
   }
 
   String _extractContent(dynamic decoded) {

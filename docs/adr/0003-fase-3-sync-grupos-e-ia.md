@@ -25,7 +25,7 @@ Se añaden los índices parciales `idx_study_groups_period (period_id, name) WHE
 
 ### 3. Sincronización opcional autoalojable
 
-- **Configuración explícita**: URL `http(s)` y token opcional se guardan en `SharedPreferences`. La app no sondea ni sincroniza en segundo plano: solo al pulsar «Probar conexión» o «Sincronizar ahora».
+- **Configuración explícita**: URL `https` (se admite `http` solo en `localhost`/`127.0.0.1`/`::1` para servidores locales) y token opcional se guardan en `SharedPreferences`. La app no sondea ni sincroniza en segundo plano: solo al pulsar «Probar conexión» o «Sincronizar ahora».
 - **Protocolo mínimo**: `GET <url>` devuelve el snapshot almacenado o `404` si no existe; `PUT <url>` reemplaza el snapshot. El token, si existe, se envía como `Authorization: Bearer <token>`. El cliente HTTP es inyectable para pruebas.
 - **Snapshot completo**: JSON con `format: "studyboard-sync"`, `version: 1`, `exportedAt` y `tables`. Incluye las trece tablas en orden de dependencias de claves foráneas. Los `BLOB` de `attachments.data` se codifican en base64; los booleanos como 0/1.
 - **Fusión last-write-wins**: por tabla y fila, la clave es `id`; gana el `updated_at` más reciente. Las filas locales que no están en remoto se conservan y se suben; las remotas que no están en local se añaden. Los borrados lógicos son filas normales, por lo que se propagan cuando su `updated_at` es más reciente.

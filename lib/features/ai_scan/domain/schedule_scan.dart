@@ -25,6 +25,7 @@ class ScannedClass {
 enum ScheduleScanErrorKind {
   missingApiKey,
   invalidEndpoint,
+  insecureEndpoint,
   imageTooLarge,
   network,
   unauthorized,

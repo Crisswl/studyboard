@@ -417,6 +417,45 @@ void main() {
           ),
         ),
       );
+
+      Future<SyncErrorKind> kindForUrl(String baseUrl) async {
+        final remote = HttpSyncRemote(
+          baseUrl: baseUrl,
+          token: 'secret',
+          client: MockClient((_) async => http.Response('', 200)),
+        );
+        try {
+          await remote.fetch();
+          fail('expected SyncException');
+        } on SyncException catch (error) {
+          return error.kind;
+        }
+      }
+
+      // Plain HTTP to a remote host would expose the bearer token.
+      expect(
+        await kindForUrl('http://sync.example/studyboard'),
+        SyncErrorKind.insecureUrl,
+      );
+      expect(
+        await kindForUrl('http://192.168.1.20:8787/studyboard'),
+        SyncErrorKind.insecureUrl,
+      );
+    });
+
+    test('allows plain HTTP for a local sync server', () async {
+      late Uri captured;
+      final remote = HttpSyncRemote(
+        baseUrl: 'http://127.0.0.1:8787/studyboard',
+        token: 'local-token',
+        client: MockClient((request) async {
+          captured = request.url;
+          return http.Response('{"format":"studyboard-sync"}', 200);
+        }),
+      );
+      final snapshot = await remote.fetch();
+      expect(captured.toString(), 'http://127.0.0.1:8787/studyboard');
+      expect(snapshot?['format'], 'studyboard-sync');
     });
   });
 }
