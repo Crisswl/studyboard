@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="StudyBoard: planificador académico open source, local-first y sin cuentas. Tu semestre, en orden.">
+  <meta name="theme-color" content="#030617" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f7fc" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="StudyBoard">
+  <meta property="og:title" content="StudyBoard · Tu semestre, en orden">
+  <meta property="og:description" content="Planificador académico open source, local-first y sin cuentas: horarios, entregas, calificaciones, apuntes y más.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="StudyBoard · Tu semestre, en orden">
+  <meta name="twitter:description" content="Planificador académico open source, local-first y sin cuentas.">
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="StudyBoard">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>StudyBoard</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    /* Branded loading screen shown until Flutter paints its first frame. */
+    #studyboard-splash {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      background: radial-gradient(circle at 50% 34%, #111c40 0%, #030617 64%);
+      color: #f5f7fc;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      transition: opacity 0.28s ease;
+    }
+    #studyboard-splash .sb-mark {
+      width: 72px;
+      height: 72px;
+      filter: drop-shadow(0 12px 28px rgba(54, 98, 227, 0.45));
+    }
+    #studyboard-splash .sb-name {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.6px;
+    }
+    #studyboard-splash .sb-name span {
+      color: #ccbdfa;
+    }
+    #studyboard-splash .sb-tagline {
+      margin-top: -10px;
+      font-size: 13px;
+      color: #97a3b7;
+    }
+    #studyboard-splash .sb-spinner {
+      width: 22px;
+      height: 22px;
+      margin-top: 6px;
+      border: 2.5px solid rgba(204, 189, 250, 0.25);
+      border-top-color: #ccbdfa;
+      border-radius: 50%;
+      animation: sb-spin 0.8s linear infinite;
+    }
+    @keyframes sb-spin {
+      to { transform: rotate(360deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #studyboard-splash .sb-spinner { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <div id="studyboard-splash" role="status" aria-live="polite" aria-label="Cargando StudyBoard">
+    <svg class="sb-mark" viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <linearGradient id="sb-bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#4774f0"/>
+          <stop offset="0.45" stop-color="#3662e3"/>
+          <stop offset="1" stop-color="#6658db"/>
+        </linearGradient>
+      </defs>
+      <rect x="0" y="0" width="100" height="100" rx="28" fill="url(#sb-bg)" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+      <rect x="21" y="21" width="24.75" height="24.75" rx="8.5" fill="rgba(255,255,255,0.94)"/>
+      <rect x="54.25" y="21" width="24.75" height="24.75" rx="8.5" fill="#ccbdfa"/>
+      <rect x="21" y="54.25" width="24.75" height="24.75" rx="8.5" fill="rgba(255,255,255,0.30)"/>
+      <rect x="54.25" y="54.25" width="24.75" height="24.75" rx="8.5" fill="rgba(255,255,255,0.94)"/>
+      <path d="M61.7 78.6 L65.6 82.6 L72.1 74.4" fill="none" stroke="#1d2e7a" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div class="sb-name">Study<span>Board</span></div>
+    <div class="sb-tagline">Tu semestre, en orden.</div>
+    <div class="sb-spinner" aria-hidden="true"></div>
+  </div>
+  <noscript>StudyBoard necesita JavaScript para funcionar.</noscript>
+  <script>
+    (function () {
+      var splash = document.getElementById('studyboard-splash');
+      if (!splash) return;
+      var hidden = false;
+      function hideSplash() {
+        if (hidden) return;
+        hidden = true;
+        splash.style.opacity = '0';
+        splash.style.pointerEvents = 'none';
+        window.setTimeout(function () {
+          if (splash.parentNode) splash.parentNode.removeChild(splash);
+        }, 320);
+      }
+      window.addEventListener('flutter-first-frame', hideSplash);
+      // Safety net in case the first-frame event never arrives.
+      window.setTimeout(hideSplash, 12000);
+    })();
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

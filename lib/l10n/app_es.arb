@@ -1,0 +1,923 @@
+{
+  "@@locale": "es",
+  "appTitle": "StudyBoard",
+  "navHome": "Inicio",
+  "navAgenda": "Agenda",
+  "navSchedule": "Horarios",
+  "navExplore": "Explorar",
+  "navSettings": "Ajustes",
+  "subjectsSection": "Materias",
+  "noSubjectsYet": "Aún no hay materias",
+  "add": "Agregar",
+  "backTooltip": "Volver",
+  "quickAddTitle": "¿Qué quieres agregar?",
+  "quickAddPeriod": "Periodo académico",
+  "quickAddPeriodSubtitle": "Año escolar, semestre o trimestre",
+  "quickAddSubject": "Materia",
+  "quickAddSubjectSubtitle": "Con color, profesor y periodo",
+  "quickAddTask": "Tarea",
+  "quickAddTaskSubtitle": "Con fecha de entrega y prioridad",
+  "quickAddExam": "Examen",
+  "quickAddExamSubtitle": "Con fecha, hora y materia",
+  "quickAddReminder": "Recordatorio",
+  "quickAddReminderSubtitle": "Suelto o vinculado a una entrega",
+  "quickAddClass": "Clase",
+  "quickAddClassSubtitle": "Un bloque fijo en tu horario",
+  "quickAddFooter": "Elige una acción para agregarla a tu planificador.",
+  "searchTitle": "Buscar",
+  "searchHint": "Busca periodos, materias, entregas, apuntes o grupos",
+  "searchClear": "Limpiar búsqueda",
+  "searchPeriodsSection": "Periodos académicos",
+  "searchNoResultsTitle": "Sin resultados",
+  "searchNoResultsBody": "Prueba con otro nombre o con menos palabras.",
+  "searchTooltipShortcut": "Buscar ({shortcut})",
+  "@searchTooltipShortcut": {
+    "placeholders": {
+      "shortcut": {
+        "type": "String"
+      }
+    }
+  },
+  "searchEmptyTitle": "Empieza a escribir",
+  "searchEmptyBody": "Busca en tus periodos, materias, entregas, apuntes y grupos.",
+  "searchSubjectsSection": "Materias",
+  "searchAssessmentsSection": "Entregas y recordatorios",
+  "searchNotesSection": "Apuntes",
+  "searchGroupsSection": "Grupos de estudio",
+  "collapseSidebarTooltip": "Contraer barra lateral",
+  "expandSidebarTooltip": "Expandir barra lateral",
+  "selectPeriodTooltip": "Cambiar de periodo",
+  "noPeriodShort": "Sin periodo",
+  "periodMenuActiveLabel": "Periodo activo",
+  "periodMenuManage": "Gestionar periodos",
+  "periodMenuNew": "Nuevo periodo",
+  "periodPickerTitle": "Tus periodos",
+  "periodPickerEmpty": "Aún no tienes periodos. Crea el primero para empezar.",
+  "greetingMorning": "Buenos días",
+  "greetingAfternoon": "Buenas tardes",
+  "greetingEvening": "Buenas noches",
+  "homeNoPeriodTitle": "Empieza por tu periodo académico",
+  "homeNoPeriodBody": "Crea tu primer periodo para organizar materias, horarios y entregas.",
+  "homeCreatePeriod": "Crear periodo",
+  "homeViewSchedule": "Ver horario",
+  "homeThisWeek": "Esta semana",
+  "homeUpcomingTitle": "Próximas entregas",
+  "homeUpcomingEmpty": "Cuando agregues tareas o exámenes, los verás aquí.",
+  "statClassesToday": "Clases hoy",
+  "statUpcomingDeadlines": "Entregas próximas",
+  "statPendingTasks": "Tareas pendientes",
+  "statRemindersToday": "Recordatorios hoy",
+  "rhythmTitle": "Ritmo académico",
+  "rhythmSubtitle": "Trabajo completado cada semana",
+  "rhythmEmptyTitle": "Aún no hay impulso",
+  "rhythmEmptyBody": "Completa tareas, exámenes o recordatorios y tu ritmo semanal aparecerá aquí.",
+  "railToday": "Hoy",
+  "railNothingTitle": "Nada programado",
+  "railNothingBody": "No hay eventos en este día.",
+  "railPreviousMonth": "Mes anterior",
+  "railNextMonth": "Mes siguiente",
+  "exploreIntro": "Todos los módulos de StudyBoard, en un solo lugar.",
+  "exploreQuickAccess": "Acceso rápido",
+  "exploreScheduleGroup": "Horario",
+  "exploreAcademic": "Académico",
+  "exploreTools": "Herramientas",
+  "moduleExams": "Exámenes",
+  "moduleExamTimeline": "Cronología de exámenes",
+  "moduleStudyGroups": "Grupos de estudio",
+  "moduleNotes": "Apuntes",
+  "moduleTasks": "Tareas",
+  "moduleReminders": "Recordatorios",
+  "moduleClassSchedules": "Horarios de clase",
+  "moduleAcademicYear": "Año académico",
+  "moduleBreaks": "Recesos",
+  "moduleGrades": "Calificaciones",
+  "moduleComparePeriods": "Comparar periodos y promedio",
+  "moduleSubjects": "Materias",
+  "moduleTeachers": "Profesores",
+  "moduleFocusTimer": "Temporizador de enfoque",
+  "moduleAgendas": "Agendas",
+  "moduleAttendance": "Asistencia",
+  "moduleGradeCalculator": "Calculadora de calificaciones",
+  "@moduleUnavailable": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "Ajustes",
+  "settingsSubtitle": "StudyBoard funciona sin cuenta y guarda todo en este dispositivo.",
+  "settingsAccountlessTitle": "Sin cuenta, sin nube",
+  "settingsAccountlessBody": "No necesitas correo ni contraseña. Tus datos se quedan aquí.",
+  "appearanceSection": "Apariencia",
+  "themeLabel": "Tema",
+  "themeSystem": "Sistema",
+  "themeLight": "Claro",
+  "themeDark": "Oscuro",
+  "languageLabel": "Idioma",
+  "languageSystem": "Sistema",
+  "languageSpanish": "Español",
+  "languageEnglish": "English",
+  "dataSection": "Datos",
+  "dataPeriodsTitle": "Periodos académicos",
+  "dataPeriodsSubtitle": "Crea, edita y activa tus periodos.",
+  "aboutSection": "Acerca de",
+  "aboutDescription": "Planificador académico open source para bachillerato y universidad. Local-first, sin cuentas y con licencia GPL-3.0-or-later.",
+  "versionLabel": "Versión",
+  "licenseLabel": "Licencia",
+  "licenseValue": "GPL-3.0-or-later",
+  "periodsTitle": "Periodos académicos",
+  "periodsSubtitle": "Un periodo reúne tus materias, tu horario y tus entregas.",
+  "periodNewButton": "Nuevo periodo",
+  "periodFormCreateTitle": "Nuevo periodo",
+  "periodFormEditTitle": "Editar periodo",
+  "periodFormCreateSubtitle": "Ponle nombre y fechas. Podrás cambiarlo cuando quieras.",
+  "periodFormEditSubtitle": "Actualiza el nombre, el tipo o las fechas de este periodo.",
+  "periodName": "Nombre",
+  "periodNameHint": "Ej. 2026-2027 o 2026-2",
+  "periodKind": "Tipo",
+  "periodKindSchoolYear": "Año escolar",
+  "periodKindSemester": "Semestre",
+  "periodKindTrimester": "Trimestre",
+  "periodKindQuarter": "Cuatrimestre",
+  "periodKindOther": "Otro",
+  "periodStartDate": "Inicio",
+  "periodEndDate": "Fin",
+  "periodSelectStart": "Elegir fecha de inicio",
+  "periodSelectEnd": "Elegir fecha de fin",
+  "periodDateRange": "Del {start} al {end}",
+  "@periodDateRange": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "periodActiveBadge": "Activo",
+  "periodActivate": "Activar",
+  "periodActivateSwitch": "Marcar como periodo activo",
+  "periodFirstActiveNote": "Será tu periodo activo. Puedes cambiar de periodo cuando quieras.",
+  "periodActiveNote": "Este es tu periodo activo.",
+  "periodOptionsTooltip": "Opciones del periodo",
+  "periodEmptyTitle": "Empieza por tu periodo académico",
+  "periodEmptyBody": "Puedes crear un año escolar, un semestre o un trimestre. Todo lo demás se acomoda alrededor.",
+  "periodEmptyAction": "Crear primer periodo",
+  "periodNameRequired": "Escribe un nombre para el periodo.",
+  "periodNameTooLong": "El nombre no puede superar los 80 caracteres.",
+  "periodNameDuplicate": "Ya existe un periodo con ese nombre.",
+  "periodInvalidRange": "La fecha de fin debe ser igual o posterior a la de inicio.",
+  "periodHasSubjects": "No se puede eliminar un periodo con materias. Elimina o mueve sus materias primero.",
+  "periodDeleteTitle": "¿Eliminar «{name}»?",
+  "@periodDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "periodDeleteBody": "El periodo se quitará de tu planificador. Esta acción no se puede deshacer.",
+  "periodDeleteActiveBody": "Es tu periodo activo. Si lo eliminas, otro de tus periodos pasará a estar activo.",
+  "periodDurationDays": "{count, plural, =1{1 día} other{{count} días}}",
+  "@periodDurationDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "periodSaved": "Periodo guardado.",
+  "periodDeleted": "Periodo eliminado.",
+  "periodActivated": "Periodo activado.",
+  "periodActionError": "No pudimos completar la acción. Inténtalo de nuevo.",
+  "cancel": "Cancelar",
+  "save": "Guardar",
+  "delete": "Eliminar",
+  "edit": "Editar",
+  "close": "Cerrar",
+  "genericError": "No pudimos guardar el cambio. Lo anterior sigue intacto.",
+  "subjectsTitle": "Tus materias",
+  "subjectsSubtitle": "Organiza tus materias con color, profesor y periodo.",
+  "subjectNewButton": "Nueva materia",
+  "subjectEmptyTitle": "Aún no hay materias",
+  "subjectEmptyBody": "Agrega tu primera materia para empezar a organizar horarios, tareas y calificaciones.",
+  "subjectEmptyAction": "Crear primera materia",
+  "subjectFormCreateTitle": "Nueva materia",
+  "subjectFormCreateSubtitle": "Se guardará en tu periodo activo.",
+  "subjectFormEditTitle": "Editar materia",
+  "subjectFormEditSubtitle": "Cambia el nombre, el profesor o el color.",
+  "subjectName": "Nombre",
+  "subjectNameHint": "Ej. Cálculo diferencial",
+  "subjectNameRequired": "Escribe un nombre para la materia.",
+  "subjectNameTooLong": "El nombre no puede superar los 120 caracteres.",
+  "subjectNameDuplicate": "Ya tienes una materia con ese nombre en este periodo.",
+  "subjectTeacher": "Profesor (opcional)",
+  "subjectTeacherHint": "Ej. Dra. Laura Gómez",
+  "subjectColor": "Color",
+  "subjectSaved": "Materia guardada.",
+  "subjectDeleted": "Materia eliminada.",
+  "subjectInUse": "No se puede eliminar: tiene clases, tareas o registros asociados.",
+  "subjectDeleteTitle": "¿Eliminar «{name}»?",
+  "@subjectDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "subjectDeleteBody": "La materia se quitará de tu planificador. Las clases y entregas asociadas deben eliminarse o moverse antes.",
+  "subjectNoPeriod": "Crea o activa un periodo antes de agregar materias.",
+  "subjectNoTeacher": "Sin profesor asignado",
+  "subjectOptionsTooltip": "Opciones de la materia",
+  "subjectCardClasses": "{count, plural, =0{Sin clases} =1{1 clase} other{{count} clases}}",
+  "@subjectCardClasses": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "subjectCardPending": "{count, plural, =0{Sin pendientes} =1{1 pendiente} other{{count} pendientes}}",
+  "@subjectCardPending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sidebarMoreSubjects": "+{count} más",
+  "@sidebarMoreSubjects": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scheduleSubtitle": "Organiza tus clases en vistas de día, semana y mes.",
+  "scheduleNewButton": "Nueva clase",
+  "classNoSubjects": "Primero crea una materia para poder agregar clases.",
+  "classEmptyTitle": "Tu horario está vacío",
+  "classEmptyBody": "Agrega tus clases con día, hora y aula para verlas aquí.",
+  "classEmptyAction": "Agregar primera clase",
+  "scheduleViewDay": "Día",
+  "scheduleViewWeek": "Semana",
+  "scheduleViewMonth": "Mes",
+  "scheduleEditHint": "Toca un bloque para editarlo o eliminarlo.",
+  "scheduleHourLabel": "{hour}:00",
+  "@scheduleHourLabel": {
+    "placeholders": {
+      "hour": {
+        "type": "int"
+      }
+    }
+  },
+  "scheduleNoClassesDay": "No tienes clases este día.",
+  "scheduleTimeRange": "{start} – {end}",
+  "@scheduleTimeRange": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "classFormCreateTitle": "Nueva clase",
+  "classFormCreateSubtitle": "Se repetirá cada semana en tu horario.",
+  "classFormEditTitle": "Editar clase",
+  "classFormEditSubtitle": "Ajusta la materia, el día o el horario.",
+  "classSubject": "Materia",
+  "classSubjectMissing": "Escribe o elige una materia para la clase.",
+  "classWeekday": "Día",
+  "classStartTime": "Inicio",
+  "classEndTime": "Fin",
+  "classRoom": "Aula (opcional)",
+  "classRoomHint": "Ej. Aula 204",
+  "classInvalidTime": "La hora de fin debe ser posterior a la de inicio.",
+  "classOverlap": "Se cruza con otra clase de ese día.",
+  "classSaved": "Clase guardada.",
+  "classDeleted": "Clase eliminada.",
+  "classDeleteTitle": "¿Eliminar esta clase?",
+  "classDeleteBody": "La clase se quitará de tu horario semanal.",
+  "agendaSubtitle": "Tareas, exámenes y recordatorios organizados por día.",
+  "agendaEmptyTitle": "Tu agenda está despejada",
+  "agendaEmptyBody": "Agrega una tarea o un examen para empezar a planear tus entregas.",
+  "agendaEmptyAction": "Agregar primera entrega",
+  "agendaFiltersAll": "Todo",
+  "agendaFilterTasks": "Tareas",
+  "agendaFilterExams": "Exámenes",
+  "agendaFilterDone": "Completadas",
+  "agendaToday": "Hoy",
+  "agendaTomorrow": "Mañana",
+  "agendaOverdueTitle": "Vencidas",
+  "agendaOverdueEmpty": "Nada vencido. Vas al día.",
+  "agendaRemindersTitle": "Próximos recordatorios",
+  "agendaNoReminders": "No tienes recordatorios programados.",
+  "agendaReminderHint": "Los recordatorios se guardan contigo y se muestran aquí según su fecha.",
+  "agendaNoMatches": "No hay elementos con este filtro.",
+  "agendaNoSubject": "Sin materia",
+  "markDone": "Marcar como completada",
+  "markPending": "Marcar como pendiente",
+  "kindTask": "Tarea",
+  "kindExam": "Examen",
+  "kindOther": "Otro",
+  "priorityNone": "Sin prioridad",
+  "priorityLow": "Baja",
+  "priorityMedium": "Media",
+  "priorityHigh": "Alta",
+  "assessmentFormCreateTaskTitle": "Nueva tarea",
+  "assessmentFormCreateExamTitle": "Nuevo examen",
+  "assessmentFormEditTitle": "Editar entrega",
+  "assessmentFormCreateSubtitle": "Agrega los detalles y no se te olvidará.",
+  "assessmentFormEditSubtitle": "Actualiza la fecha, la prioridad o la nota.",
+  "assessmentKind": "Tipo",
+  "assessmentTitle": "Título",
+  "assessmentTitleHint": "Ej. Ensayo final de historia",
+  "assessmentTitleRequired": "Escribe un título.",
+  "assessmentTitleTooLong": "El título no puede superar los 160 caracteres.",
+  "assessmentSubject": "Materia",
+  "assessmentSubjectMissing": "Elige una materia.",
+  "assessmentDueDate": "Fecha de entrega",
+  "assessmentDueTime": "Hora",
+  "assessmentAllDay": "Todo el día",
+  "assessmentPriority": "Prioridad",
+  "assessmentReminder": "Recordatorio",
+  "reminderNone": "Sin recordatorio",
+  "reminderOneHour": "1 hora antes",
+  "reminderOneDay": "1 día antes",
+  "assessmentGrade": "Calificación (opcional)",
+  "assessmentGradeHint": "Puedes agregarla ahora o más tarde desde el mismo formulario.",
+  "assessmentScore": "Nota",
+  "assessmentMaxScore": "Máximo",
+  "assessmentWeight": "Peso",
+  "assessmentInvalidGrade": "Revisa la nota: debe ser un número válido y el máximo y el peso deben ser mayores que cero.",
+  "assessmentNotes": "Notas (opcional)",
+  "assessmentNotesHint": "Instrucciones, temas o enlaces de estudio",
+  "assessmentSaved": "Entrega guardada.",
+  "assessmentDeleted": "Entrega eliminada.",
+  "assessmentDone": "Entrega completada.",
+  "assessmentPending": "Entrega marcada como pendiente.",
+  "assessmentOptionsTooltip": "Opciones de la entrega",
+  "assessmentDeleteTitle": "¿Eliminar «{title}»?",
+  "@assessmentDeleteTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "assessmentDeleteBody": "La entrega y sus recordatorios se quitarán de tu agenda.",
+  "gradesTitle": "Calificaciones",
+  "gradesSubtitle": "Promedios ponderados por materia y una calculadora rápida.",
+  "gradesOverall": "Promedio general",
+  "gradesGradedItems": "{count, plural, =0{Sin notas registradas} =1{1 entrega con nota} other{{count} entregas con nota}}",
+  "@gradesGradedItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "gradesPerSubject": "Promedio por materia",
+  "gradesNoGradesTitle": "Aún no hay notas",
+  "gradesNoGradesBody": "Agrega una calificación a una tarea o examen y verás aquí tu promedio ponderado.",
+  "gradesCalculatorTitle": "Calculadora de calificaciones",
+  "gradesCalculatorSubtitle": "Prueba escenarios con nota, máximo y peso para cada componente.",
+  "gradesScore": "Nota",
+  "gradesMax": "Máximo",
+  "gradesWeightLabel": "Peso",
+  "gradesAddComponent": "Agregar componente",
+  "gradesRemoveComponent": "Quitar componente",
+  "gradesResult": "Resultado",
+  "gradesNoResult": "Completa al menos una nota para ver el resultado ponderado.",
+  "attendanceTitle": "Asistencia",
+  "attendanceSubtitle": "Registra tu asistencia por materia y consulta tus porcentajes.",
+  "attendanceNoSubjectsTitle": "Sin materias para registrar",
+  "attendanceNoSubjectsBody": "Crea una materia y vuelve aquí para marcar tu asistencia.",
+  "attendanceOverall": "Asistencia general",
+  "attendanceRecords": "{count, plural, =0{Sin registros} =1{1 registro} other{{count} registros}}",
+  "@attendanceRecords": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "attendanceRate": "Asistencia: {rate}%",
+  "@attendanceRate": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "attendanceNoRecords": "Sin registros todavía",
+  "attendanceToday": "Hoy",
+  "attendanceDate": "Fecha de asistencia",
+  "attendancePrevDay": "Día anterior",
+  "attendanceNextDay": "Día siguiente",
+  "attendancePresent": "Presente",
+  "attendanceLate": "Tarde",
+  "attendanceAbsent": "Ausente",
+  "attendanceExcused": "Justificada",
+  "attendanceHistory": "Historial reciente",
+  "attendanceNoHistory": "Cuando marques asistencia, verás el historial aquí.",
+  "attendanceSaved": "Asistencia guardada.",
+  "attendanceCleared": "Registro de asistencia quitado.",
+  "attendanceClear": "Quitar registro",
+  "focusTitle": "Temporizador de enfoque",
+  "focusSubtitle": "Concéntrate en una tarea y registra tu tiempo de estudio.",
+  "focusModeFocus": "Enfoque",
+  "focusModeShort": "Descanso corto",
+  "focusModeLong": "Descanso largo",
+  "focusStart": "Iniciar",
+  "focusPause": "Pausar",
+  "focusResume": "Reanudar",
+  "focusReset": "Reiniciar",
+  "focusSaveProgress": "Guardar avance",
+  "focusSubject": "Materia (opcional)",
+  "focusNoSubject": "Sin materia",
+  "focusSessionSaved": "Sesión de enfoque guardada.",
+  "focusProgressSaved": "Avance guardado.",
+  "focusMinutesToday": "Minutos hoy",
+  "focusSessionsCount": "Sesiones",
+  "focusHistory": "Sesiones recientes",
+  "focusHistoryEmpty": "Todavía no hay sesiones guardadas.",
+  "focusMinutesShort": "{count} min",
+  "@focusMinutesShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "focusCompletedTitle": "¡Buen trabajo!",
+  "focusCompletedBody": "Guardamos tu sesión de enfoque.",
+  "focusBreakHint": "Los descansos no se guardan como sesiones de enfoque.",
+  "focusHint": "Elige un bloque de tiempo y empieza. Puedes pausar o guardar tu avance.",
+  "dataExportTitle": "Exportar calendario (.ics)",
+  "dataExportSubtitle": "Descarga tus clases, tareas y exámenes para tu calendario.",
+  "exportSaved": "Calendario exportado en {path}",
+  "@exportSaved": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "exportEmpty": "Tu periodo no tiene clases ni entregas para exportar.",
+  "exportError": "No pudimos exportar el calendario. Inténtalo de nuevo.",
+  "homeClassesTodayTitle": "{count, plural, =0{Hoy no hay clases} =1{1 clase hoy} other{{count} clases hoy}}",
+  "@homeClassesTodayTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeClassesTodayBody": "Tu horario para hoy está despejado.",
+  "homeNextClass": "Próxima clase: {subject} a las {time}",
+  "@homeNextClass": {
+    "placeholders": {
+      "subject": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "homeWeekDone": "{count, plural, =0{Sin trabajo registrado} =1{1 entrega completada esta semana} other{{count} entregas completadas esta semana}}",
+  "@homeWeekDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeUpcomingSummary": "{count, plural, =0{Nada pendiente} =1{1 entrega pendiente} other{{count} entregas pendientes}}",
+  "@homeUpcomingSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeNextDue": "Próxima: {title} · {date}",
+  "@homeNextDue": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "rhythmFocus": "{count, plural, =0{Sin sesiones de enfoque} =1{1 sesión de enfoque} other{{count} sesiones de enfoque}}",
+  "@rhythmFocus": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rhythmWeekDone": "{count, plural, =0{Sin entregas completadas} =1{1 entrega completada esta semana} other{{count} entregas completadas esta semana}}",
+  "@rhythmWeekDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeClassesDoneBody": "Ya terminaron tus clases de hoy.",
+  "breaksTitle": "Recesos",
+  "breaksSubtitle": "Vacaciones y pausas del periodo activo.",
+  "breaksNewButton": "Nuevo receso",
+  "breaksFormCreateTitle": "Nuevo receso",
+  "breaksFormEditTitle": "Editar receso",
+  "breaksFormSubtitle": "Las clases dentro de estas fechas se ocultan y no se exportan al calendario.",
+  "breaksNameLabel": "Nombre",
+  "breaksNameHint": "p. ej., Semana Santa",
+  "breaksStartLabel": "Inicio",
+  "breaksEndLabel": "Fin",
+  "breaksNoteLabel": "Nota (opcional)",
+  "breaksNameRequired": "Escribe un nombre para el receso.",
+  "breaksNameTooLong": "El nombre es demasiado largo.",
+  "breaksInvalidRange": "La fecha de fin debe ser igual o posterior al inicio.",
+  "breaksSaved": "Receso guardado.",
+  "breaksDeleted": "Receso eliminado.",
+  "breaksDeleteTitle": "¿Eliminar «{name}»?",
+  "@breaksDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "breaksDeleteBody": "Las clases volverán a aparecer en esas fechas.",
+  "breaksEmptyTitle": "Sin recesos",
+  "breaksEmptyBody": "Añade vacaciones o pausas para ocultar tus clases en esas fechas.",
+  "breaksDays": "{count, plural, =1{1 día} other{{count} días}}",
+  "@breaksDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "breaksActiveToday": "Hoy estás de receso: {name}",
+  "@breaksActiveToday": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "notesTitle": "Apuntes",
+  "notesSubtitle": "Guarda ideas, resúmenes y archivos de tus materias.",
+  "notesNewButton": "Nuevo apunte",
+  "notesFormCreateTitle": "Nuevo apunte",
+  "notesFormEditTitle": "Editar apunte",
+  "notesFormSubtitle": "Se guarda solo en este dispositivo.",
+  "notesTitleLabel": "Título",
+  "notesTitleRequired": "Escribe un título para el apunte.",
+  "notesTitleTooLong": "El título es demasiado largo.",
+  "notesBodyLabel": "Contenido",
+  "notesBodyHint": "Escribe tus ideas, resúmenes o referencias…",
+  "notesSubjectLabel": "Materia (opcional)",
+  "notesNoSubject": "Sin materia",
+  "notesSaved": "Apunte guardado.",
+  "notesDeleted": "Apunte eliminado.",
+  "notesDeleteTitle": "¿Eliminar «{name}»?",
+  "@notesDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "notesDeleteBody": "También se eliminarán sus adjuntos.",
+  "notesEmptyTitle": "Sin apuntes",
+  "notesEmptyBody": "Crea tu primer apunte para tenerlo siempre a mano.",
+  "notesFilterAll": "Todas",
+  "notesAttachmentsTitle": "Adjuntos ({count})",
+  "@notesAttachmentsTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notesAddAttachment": "Adjuntar archivo",
+  "notesAttachmentAdded": "Archivo adjuntado.",
+  "notesAttachmentDeleted": "Adjunto eliminado.",
+  "notesAttachmentTooLarge": "El archivo supera el límite de 10 MB.",
+  "notesAttachmentEmpty": "El archivo está vacío.",
+  "notesAttachmentSave": "Descargar",
+  "notesAttachmentSaved": "Archivo guardado en {location}.",
+  "@notesAttachmentSaved": {
+    "placeholders": {
+      "location": {
+        "type": "String"
+      }
+    }
+  },
+  "notesAttachmentDeleteTitle": "¿Eliminar «{name}»?",
+  "@notesAttachmentDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "notesUpdated": "Actualizado {date}",
+  "@notesUpdated": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "notesAttachmentPickerError": "No se pudo abrir el selector de archivos.",
+  "notesAttachmentFailed": "No se pudo adjuntar el archivo.",
+  "notesBodyEmpty": "Sin contenido",
+  "groupsTitle": "Grupos de estudio",
+  "groupsSubtitle": "Organiza equipos, encuentros y personas de tus materias.",
+  "groupsNewButton": "Nuevo grupo",
+  "groupsFormCreateTitle": "Nuevo grupo",
+  "groupsFormEditTitle": "Editar grupo",
+  "groupsFormSubtitle": "Se guarda solo en este dispositivo.",
+  "groupsNameLabel": "Nombre",
+  "groupsNameHint": "p. ej., Cálculo II · equipo 3",
+  "groupsNameRequired": "Escribe un nombre para el grupo.",
+  "groupsNameTooLong": "El nombre es demasiado largo.",
+  "groupsDuplicateName": "Ya existe un grupo con ese nombre.",
+  "groupsSubjectMissing": "La materia seleccionada ya no está disponible.",
+  "groupsSubjectLabel": "Materia (opcional)",
+  "groupsNoSubject": "Sin materia",
+  "groupsMeetingLabel": "Encuentro (opcional)",
+  "groupsMeetingHint": "p. ej., Jueves 18:00 · Biblioteca",
+  "groupsDescriptionLabel": "Descripción (opcional)",
+  "groupsDescriptionHint": "Objetivo, temas o acuerdos del grupo…",
+  "groupsColorLabel": "Color",
+  "groupsSaved": "Grupo guardado.",
+  "groupsDeleted": "Grupo eliminado.",
+  "groupsDeleteTitle": "¿Eliminar «{name}»?",
+  "@groupsDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupsDeleteBody": "También se eliminarán sus integrantes.",
+  "groupsEmptyTitle": "Sin grupos",
+  "groupsEmptyBody": "Crea un grupo para organizar encuentros y personas.",
+  "groupsMembersTitle": "Integrantes ({count})",
+  "@groupsMembersTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "groupsNoMembers": "Aún no hay integrantes.",
+  "groupsAddMember": "Agregar integrante",
+  "groupsMemberFormTitle": "Nuevo integrante",
+  "groupsMemberNameLabel": "Nombre",
+  "groupsMemberNameHint": "p. ej., Ana",
+  "groupsMemberContactLabel": "Contacto (opcional)",
+  "groupsMemberContactHint": "Correo, usuario o teléfono",
+  "groupsMemberNameRequired": "Escribe el nombre del integrante.",
+  "groupsMemberNameTooLong": "El nombre es demasiado largo.",
+  "groupsMemberContactTooLong": "El contacto es demasiado largo.",
+  "groupsMemberSaved": "Integrante agregado.",
+  "groupsMemberRemoved": "Integrante eliminado.",
+  "groupsRemoveMemberTitle": "¿Quitar a «{name}»?",
+  "@groupsRemoveMemberTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupsRemoveMemberBody": "Solo se quita de este grupo.",
+  "syncTitle": "Sincronización autoalojable",
+  "syncSubtitle": "Respalda y sincroniza tus datos con un servidor propio, solo cuando tú quieras.",
+  "syncPrivacyTitle": "Opcional y explícita",
+  "syncPrivacyBody": "StudyBoard no se conecta a nada por su cuenta. Al sincronizar, se envía una copia de tus datos al servidor que configures; la clave se guarda solo en este dispositivo.",
+  "syncConnectionSection": "Servidor de sincronización",
+  "syncUrlLabel": "URL del servidor",
+  "syncUrlHint": "https://mi-servidor.example/studyboard",
+  "syncTokenLabel": "Token (opcional)",
+  "syncTokenHint": "Se envía como Bearer si lo escribes",
+  "syncShowToken": "Mostrar",
+  "syncHideToken": "Ocultar",
+  "syncNow": "Sincronizar ahora",
+  "syncProbe": "Probar conexión",
+  "syncClear": "Borrar configuración",
+  "syncWorking": "Conectando con el servidor…",
+  "syncLastSync": "Última sincronización: {date}",
+  "@syncLastSync": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "syncProbeFound": "Conexión correcta. El servidor ya tiene una copia.",
+  "syncProbeEmpty": "Conexión correcta. El servidor aún no tiene datos.",
+  "syncResultSummary": "Sincronización completada: {downloaded} recibidos y {uploaded} enviados.",
+  "@syncResultSummary": {
+    "placeholders": {
+      "downloaded": {
+        "type": "int"
+      },
+      "uploaded": {
+        "type": "int"
+      }
+    }
+  },
+  "syncDone": "Datos sincronizados.",
+  "syncCleared": "Configuración de sincronización borrada.",
+  "syncClearTitle": "¿Borrar la configuración de sincronización?",
+  "syncClearBody": "Se quitarán la URL, el token y la fecha de la última sincronización de este dispositivo. Tus datos locales no se tocan.",
+  "syncErrorNotConfigured": "Escribe una URL http(s) válida.",
+  "syncErrorUnauthorized": "El servidor rechazó el token.",
+  "syncErrorNetwork": "No pudimos conectar con el servidor.",
+  "syncErrorServer": "El servidor respondió con un error.",
+  "syncErrorInvalidResponse": "La respuesta del servidor no es válida.",
+  "syncErrorFormat": "La copia remota no tiene un formato compatible.",
+  "syncErrorLocal": "No pudimos aplicar los datos sincronizados.",
+  "syncHelpTitle": "¿Cómo funciona?",
+  "syncHelpBody": "Usa el protocolo GET/PUT del proyecto con el servidor de referencia tools/studyboard_sync_server.py o cualquier servicio compatible. Las filas se combinan por id y updated_at, y los borrados se propagan.",
+  "moduleAiScan": "Escanear horario con IA",
+  "moduleSync": "Sincronización propia",
+  "dataSyncTitle": "Sincronización autoalojable",
+  "dataSyncSubtitle": "Conecta un servidor propio y sincroniza cuando quieras.",
+  "dataAiScanTitle": "Escanear horario con IA",
+  "dataAiScanSubtitle": "Usa tu propia clave para importar clases desde una imagen.",
+  "dataGroupsTitle": "Grupos de estudio",
+  "dataGroupsSubtitle": "Organiza equipos, encuentros e integrantes.",
+  "scanTitle": "Escanear horario con IA",
+  "scanSubtitle": "Convierte una foto o captura de tu horario en clases, usando tu propia clave.",
+  "scanPrivacyTitle": "Tu clave, tu proveedor",
+  "scanPrivacyBody": "La imagen y la clave solo se envían al endpoint que configures. La clave se guarda en este dispositivo y no se comparte con StudyBoard.",
+  "scanConfigSection": "Proveedor de IA",
+  "scanEndpointLabel": "Endpoint compatible con OpenAI",
+  "scanEndpointHint": "https://api.openai.com/v1",
+  "scanModelLabel": "Modelo",
+  "scanModelHint": "gpt-4o-mini",
+  "scanApiKeyLabel": "Clave de API",
+  "scanApiKeyHint": "sk-…",
+  "scanSaveConfig": "Guardar configuración",
+  "scanConfigSaved": "Configuración de IA guardada.",
+  "scanImageSection": "Imagen del horario",
+  "scanNoImageHint": "Elige una imagen PNG, JPG o WebP de tu horario. Se analizará solo cuando pulses «Analizar».",
+  "scanPickImage": "Elegir imagen",
+  "scanChangeImage": "Cambiar imagen",
+  "scanAnalyze": "Analizar",
+  "scanWorking": "Analizando la imagen…",
+  "scanPreviewSection": "Clases detectadas ({count})",
+  "@scanPreviewSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanPreviewSubtitle": "Se importarán en el periodo «{period}».",
+  "@scanPreviewSubtitle": {
+    "placeholders": {
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "scanNoPeriodHint": "Crea un periodo activo para importar las clases.",
+  "scanImportButton": "Importar {count} clases",
+  "@scanImportButton": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanNoClasses": "No se detectaron clases en la imagen.",
+  "scanImportSummary": "Se importaron {imported} clases y se omitieron {skipped}. Materias nuevas: {subjects}.",
+  "@scanImportSummary": {
+    "placeholders": {
+      "imported": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      },
+      "subjects": {
+        "type": "int"
+      }
+    }
+  },
+  "scanHelpTitle": "Cómo funciona",
+  "scanHelpBody": "Se envía la imagen al modelo que elijas con una petición de chat compatible con OpenAI. Las clases detectadas se muestran antes de importar; las materias nuevas se crean automáticamente y los bloques que se solapan se omiten.",
+  "scanErrorMissingKey": "Escribe tu clave de API para continuar.",
+  "scanErrorInvalidEndpoint": "El endpoint no es una URL http(s) válida.",
+  "scanErrorImageTooLarge": "La imagen supera el límite de 12 MB.",
+  "scanErrorEmptyImage": "La imagen está vacía.",
+  "scanErrorNoImage": "Elige una imagen primero.",
+  "scanErrorPicker": "No se pudo abrir el selector de archivos.",
+  "scanErrorNetwork": "No pudimos conectar con el proveedor de IA.",
+  "scanErrorUnauthorized": "El proveedor rechazó la clave de API.",
+  "scanErrorRateLimited": "El proveedor limitó las solicitudes. Intenta más tarde.",
+  "scanErrorServer": "El proveedor respondió con un error.",
+  "scanErrorInvalidResponse": "La respuesta del modelo no se pudo interpretar.",
+  "scanErrorNoPeriod": "Crea un periodo activo antes de importar.",
+  "scanErrorImport": "No se pudieron importar las clases.",
+  "gradesCompareButton": "Comparar periodos",
+  "compareTitle": "Comparar periodos",
+  "compareSubtitle": "Compara tu promedio general y por materia entre periodos.",
+  "compareRefresh": "Actualizar",
+  "compareLoadErrorTitle": "No se pudo cargar la comparativa",
+  "compareLoadErrorBody": "Intenta actualizar la página para volver a calcular los promedios.",
+  "compareRetry": "Reintentar",
+  "compareNoGradesTitle": "Aún no hay notas para comparar",
+  "compareNoGradesBody": "Registra calificaciones en tus materias y aquí verás la comparación entre periodos.",
+  "compareGoToGrades": "Ir a Calificaciones",
+  "compareOnePeriodHint": "Solo hay un periodo con notas. Agrega calificaciones en otro periodo para comparar.",
+  "compareOverallTitle": "Promedio general por periodo",
+  "compareSubjectsTitle": "Comparativa por materia",
+  "compareSubjectsSubtitle": "Promedios ponderados con la misma fórmula que Calificaciones.",
+  "compareNoSubjects": "No hay materias con notas en estos periodos.",
+  "compareSubjectColumn": "Materia",
+  "compareBestBadge": "Mejor promedio",
+  "compareActiveBadge": "Activo",
+  "classSubjectHint": "Escribe o elige una materia",
+  "classSubjectExisting": "Materias existentes",
+  "classSubjectCreateHint": "Se creará la materia «{name}».",
+  "@classSubjectCreateHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "classWeekdays": "Días",
+  "classWeekdaysHint": "Elige uno o varios días.",
+  "classWeekdayMissing": "Elige al menos un día para la clase.",
+  "classOverlapOnDays": "Se cruza con otra clase en: {days}.",
+  "@classOverlapOnDays": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "dataPdfImportTitle": "Importar horario desde PDF",
+  "dataPdfImportSubtitle": "Carga tus clases desde el PDF del horario de tu institución.",
+  "pdfImportTitle": "Importar horario desde PDF",
+  "pdfImportSubtitle": "Elige el PDF de tu horario (BUAP o cualquier institución) y carga sus clases en Horarios.",
+  "pdfImportPrivacyTitle": "Procesamiento local",
+  "pdfImportPrivacyBody": "El PDF se lee en tu dispositivo para extraer las clases. No se sube a ningún servidor ni necesita conexión.",
+  "pdfImportFileSection": "Archivo PDF",
+  "pdfImportNoFileHint": "Elige un PDF con texto seleccionable: el horario oficial de tu facultad, una captura exportada o el archivo que te compartió tu institución.",
+  "pdfImportPick": "Elegir PDF",
+  "pdfImportChange": "Cambiar PDF",
+  "pdfImportWorking": "Analizando el horario…",
+  "pdfImportPreviewSection": "Clases detectadas ({count})",
+  "@pdfImportPreviewSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pdfImportSectionLabel": "Sección del horario",
+  "pdfImportAllSections": "Todas",
+  "pdfImportImportButton": "Importar {count} clases",
+  "@pdfImportImportButton": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pdfImportNoClasses": "No se encontraron clases en este PDF. Si es una imagen escaneada, usa «Escanear horario con IA».",
+  "pdfImportHelpTitle": "Cómo funciona",
+  "pdfImportHelpBody": "StudyBoard lee el texto del PDF en tu dispositivo y reconoce listas por día y hora, programaciones de la BUAP con claves de días y tablas con columnas de lunes a viernes. Revisa la vista previa, elige la sección si el PDF trae varias y quita las clases que no necesites antes de importar.",
+  "pdfImportErrorEmpty": "El archivo está vacío.",
+  "pdfImportErrorTooLarge": "El PDF supera el límite de 20 MB.",
+  "pdfImportErrorNotPdf": "El archivo no es un PDF válido.",
+  "pdfImportErrorTooManyPages": "El PDF tiene demasiadas páginas (máximo 40).",
+  "pdfImportErrorUnreadable": "No se pudo leer el PDF. Puede estar dañado o protegido con contraseña.",
+  "pdfImportErrorNoText": "Este PDF no tiene texto seleccionable (parece escaneado). Usa «Escanear horario con IA» para importarlo desde una imagen.",
+  "pdfImportErrorPicker": "No se pudo abrir el selector de archivos.",
+  "pdfImportErrorUnknown": "No se pudo analizar el PDF.",
+  "pdfImportErrorNoPeriod": "Crea un periodo activo antes de importar.",
+  "pdfImportErrorImport": "No se pudieron importar las clases.",
+  "retry": "Reintentar",
+  "screenLoadError": "No se pudo cargar esta pantalla. Revisa tu conexión e inténtalo de nuevo."
+}

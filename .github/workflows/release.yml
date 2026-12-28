@@ -1,0 +1,100 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  web:
+    name: Web bundle
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.1'
+          channel: stable
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Build web (self-hosted, no CDN)
+        run: flutter build web --release --no-web-resources-cdn --no-wasm-dry-run
+
+      - name: Package web bundle
+        run: |
+          cd build/web
+          zip -qr ../../studyboard-web.zip .
+
+      - name: Upload web bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: studyboard-web
+          path: studyboard-web.zip
+          if-no-files-found: error
+
+  macos:
+    name: macOS app and DMG
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check tag matches app version
+        run: |
+          VERSION="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' macos_app/Info.plist)"
+          if [ "v${VERSION}" != "${GITHUB_REF_NAME}" ]; then
+            echo "Tag ${GITHUB_REF_NAME} does not match Info.plist version v${VERSION}" >&2
+            exit 1
+          fi
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.1'
+          channel: stable
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Build .app and .dmg
+        run: bash macos_app/scripts/make-dmg.sh
+
+      - name: Upload DMG and checksums
+        uses: actions/upload-artifact@v4
+        with:
+          name: studyboard-macos
+          path: |
+            dist/StudyBoard-*.dmg
+            dist/SHA256SUMS.txt
+          if-no-files-found: error
+
+  publish:
+    name: Publish GitHub Release
+    needs: [web, macos]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+
+      - name: Collect release assets
+        run: |
+          mkdir -p release
+          cp artifacts/studyboard-web/studyboard-web.zip release/
+          cp artifacts/studyboard-macos/StudyBoard-*.dmg release/
+          cp artifacts/studyboard-macos/SHA256SUMS.txt release/
+
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" release/* \
+            --repo "${GITHUB_REPOSITORY}" \
+            --title "StudyBoard ${GITHUB_REF_NAME}" \
+            --generate-notes

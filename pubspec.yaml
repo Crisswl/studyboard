@@ -1,0 +1,74 @@
+name: studyboard
+description: "StudyBoard: planificador académico open source, local-first y sin cuentas."
+publish_to: 'none'
+version: 0.4.4+8
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Estado e inyección de dependencias
+  flutter_riverpod: ^3.5.0
+
+  # Navegación
+  go_router: ^18.2.1
+
+  # Persistencia local
+  drift: ^2.36.0
+  drift_flutter: ^0.3.1
+  shared_preferences: ^2.5.6
+
+  # Utilidades
+  intl: ^0.20.3
+  uuid: ^4.7.0
+  path: ^1.9.1
+  path_provider: ^2.1.7
+  web: ^1.1.1
+
+  # Interfaz (Material 3 separado de Flutter 3.50+; iconos Phosphor empaquetados)
+  material_ui: ^1.14.0
+
+  # Adjuntos locales, exportación y funciones opcionales de red
+  file_selector: ^1.1.0
+  http: ^1.7.0
+  pdf_graphics: ^16.6.0
+  pdf_document: ^16.6.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.17.2
+  drift_dev: ^2.36.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/fonts/OFL-PlusJakartaSans.txt
+    - assets/icons/LICENSE-Phosphor.txt
+
+  fonts:
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/PlusJakartaSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/PlusJakartaSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/PlusJakartaSans-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/PlusJakartaSans-ExtraBold.ttf
+          weight: 800
+    - family: PhosphorRegular
+      fonts:
+        - asset: assets/icons/Phosphor.ttf
+    - family: PhosphorFill
+      fonts:
+        - asset: assets/icons/Phosphor-Fill.ttf

@@ -1,0 +1,23 @@
+# Cache rules for static hosts that support the `_headers` file
+# (Netlify, Cloudflare Pages). Flutter serves the app shell from index.html
+# and flutter_bootstrap.js, so those must always be revalidated; hashed or
+# immutable-looking assets are not content-hashed by default, so keep their
+# lifetime short. The macOS wrapper ignores this file.
+/index.html
+  Cache-Control: no-cache
+/flutter_bootstrap.js
+  Cache-Control: no-cache
+/flutter_service_worker.js
+  Cache-Control: no-cache
+/version.json
+  Cache-Control: no-cache
+/manifest.json
+  Cache-Control: no-cache
+/main.dart.js*
+  Cache-Control: public, max-age=3600
+/assets/*
+  Cache-Control: public, max-age=86400
+/canvaskit/*
+  Cache-Control: public, max-age=86400
+/icons/*
+  Cache-Control: public, max-age=86400

@@ -1,0 +1,923 @@
+{
+  "@@locale": "en",
+  "appTitle": "StudyBoard",
+  "navHome": "Home",
+  "navAgenda": "Agenda",
+  "navSchedule": "Schedule",
+  "navExplore": "Explore",
+  "navSettings": "Settings",
+  "subjectsSection": "Courses",
+  "noSubjectsYet": "No courses yet",
+  "add": "Add",
+  "backTooltip": "Back",
+  "quickAddTitle": "What do you want to add?",
+  "quickAddPeriod": "Academic term",
+  "quickAddPeriodSubtitle": "School year, semester, or trimester",
+  "quickAddSubject": "Course",
+  "quickAddSubjectSubtitle": "With color, teacher, and term",
+  "quickAddTask": "Task",
+  "quickAddTaskSubtitle": "With due date and priority",
+  "quickAddExam": "Exam",
+  "quickAddExamSubtitle": "With date, time, and course",
+  "quickAddReminder": "Reminder",
+  "quickAddReminderSubtitle": "Standalone or linked to a deadline",
+  "quickAddClass": "Class",
+  "quickAddClassSubtitle": "A recurring block on your schedule",
+  "quickAddFooter": "Choose an action to add it to your planner.",
+  "searchTitle": "Search",
+  "searchHint": "Search terms, courses, deadlines, notes, or groups",
+  "searchClear": "Clear search",
+  "searchPeriodsSection": "Academic terms",
+  "searchNoResultsTitle": "No results",
+  "searchNoResultsBody": "Try another name or fewer words.",
+  "searchTooltipShortcut": "Search ({shortcut})",
+  "@searchTooltipShortcut": {
+    "placeholders": {
+      "shortcut": {
+        "type": "String"
+      }
+    }
+  },
+  "searchEmptyTitle": "Start typing",
+  "searchEmptyBody": "Search across your terms, courses, deadlines, notes, and groups.",
+  "searchSubjectsSection": "Courses",
+  "searchAssessmentsSection": "Deadlines and reminders",
+  "searchNotesSection": "Notes",
+  "searchGroupsSection": "Study groups",
+  "collapseSidebarTooltip": "Collapse sidebar",
+  "expandSidebarTooltip": "Expand sidebar",
+  "selectPeriodTooltip": "Switch term",
+  "noPeriodShort": "No term",
+  "periodMenuActiveLabel": "Active term",
+  "periodMenuManage": "Manage terms",
+  "periodMenuNew": "New term",
+  "periodPickerTitle": "Your terms",
+  "periodPickerEmpty": "You don't have any terms yet. Create the first one to get started.",
+  "greetingMorning": "Good morning",
+  "greetingAfternoon": "Good afternoon",
+  "greetingEvening": "Good evening",
+  "homeNoPeriodTitle": "Start with your academic term",
+  "homeNoPeriodBody": "Create your first term to organize courses, schedules, and deadlines.",
+  "homeCreatePeriod": "Create term",
+  "homeViewSchedule": "View schedule",
+  "homeThisWeek": "This week",
+  "homeUpcomingTitle": "Upcoming deadlines",
+  "homeUpcomingEmpty": "Once you add tasks or exams, they will show up here.",
+  "statClassesToday": "Classes today",
+  "statUpcomingDeadlines": "Upcoming deadlines",
+  "statPendingTasks": "Pending tasks",
+  "statRemindersToday": "Reminders today",
+  "rhythmTitle": "Academic rhythm",
+  "rhythmSubtitle": "Work completed each week",
+  "rhythmEmptyTitle": "No momentum yet",
+  "rhythmEmptyBody": "Complete tasks, exams, or reminders and your weekly rhythm will appear here.",
+  "railToday": "Today",
+  "railNothingTitle": "Nothing scheduled",
+  "railNothingBody": "There are no events on this day.",
+  "railPreviousMonth": "Previous month",
+  "railNextMonth": "Next month",
+  "exploreIntro": "Every StudyBoard module, in one place.",
+  "exploreQuickAccess": "Quick access",
+  "exploreScheduleGroup": "Schedule",
+  "exploreAcademic": "Academic",
+  "exploreTools": "Tools",
+  "moduleExams": "Exams",
+  "moduleExamTimeline": "Exam timeline",
+  "moduleStudyGroups": "Study groups",
+  "moduleNotes": "Notes",
+  "moduleTasks": "Tasks",
+  "moduleReminders": "Reminders",
+  "moduleClassSchedules": "Class schedules",
+  "moduleAcademicYear": "Academic year",
+  "moduleBreaks": "Breaks",
+  "moduleGrades": "Grades",
+  "moduleComparePeriods": "Compare terms and average",
+  "moduleSubjects": "Courses",
+  "moduleTeachers": "Teachers",
+  "moduleFocusTimer": "Focus timer",
+  "moduleAgendas": "Agendas",
+  "moduleAttendance": "Attendance",
+  "moduleGradeCalculator": "Grade calculator",
+  "@moduleUnavailable": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "Settings",
+  "settingsSubtitle": "StudyBoard works without an account and keeps everything on this device.",
+  "settingsAccountlessTitle": "No account, no cloud",
+  "settingsAccountlessBody": "No email or password needed. Your data stays here.",
+  "appearanceSection": "Appearance",
+  "themeLabel": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "languageLabel": "Language",
+  "languageSystem": "System",
+  "languageSpanish": "Español",
+  "languageEnglish": "English",
+  "dataSection": "Data",
+  "dataPeriodsTitle": "Academic terms",
+  "dataPeriodsSubtitle": "Create, edit, and activate your terms.",
+  "aboutSection": "About",
+  "aboutDescription": "Open source academic planner for high school and university. Local-first, no accounts, licensed under GPL-3.0-or-later.",
+  "versionLabel": "Version",
+  "licenseLabel": "License",
+  "licenseValue": "GPL-3.0-or-later",
+  "periodsTitle": "Academic terms",
+  "periodsSubtitle": "A term brings together your courses, schedule, and deadlines.",
+  "periodNewButton": "New term",
+  "periodFormCreateTitle": "New term",
+  "periodFormEditTitle": "Edit term",
+  "periodFormCreateSubtitle": "Give it a name and dates. You can change them later.",
+  "periodFormEditSubtitle": "Update the name, type, or dates of this term.",
+  "periodName": "Name",
+  "periodNameHint": "e.g. 2026-2027 or 2026-2",
+  "periodKind": "Type",
+  "periodKindSchoolYear": "School year",
+  "periodKindSemester": "Semester",
+  "periodKindTrimester": "Trimester",
+  "periodKindQuarter": "Quarter",
+  "periodKindOther": "Other",
+  "periodStartDate": "Start",
+  "periodEndDate": "End",
+  "periodSelectStart": "Choose start date",
+  "periodSelectEnd": "Choose end date",
+  "periodDateRange": "{start} – {end}",
+  "@periodDateRange": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "periodActiveBadge": "Active",
+  "periodActivate": "Activate",
+  "periodActivateSwitch": "Set as active term",
+  "periodFirstActiveNote": "This will be your active term. You can switch terms whenever you want.",
+  "periodActiveNote": "This is your active term.",
+  "periodOptionsTooltip": "Term options",
+  "periodEmptyTitle": "Start with your academic term",
+  "periodEmptyBody": "You can create a school year, a semester, or a trimester. Everything else falls into place around it.",
+  "periodEmptyAction": "Create first term",
+  "periodNameRequired": "Enter a name for the term.",
+  "periodNameTooLong": "The name cannot be longer than 80 characters.",
+  "periodNameDuplicate": "A term with that name already exists.",
+  "periodInvalidRange": "End date must be on or after the start date.",
+  "periodHasSubjects": "A term with courses cannot be deleted. Remove or move its courses first.",
+  "periodDeleteTitle": "Delete “{name}”?",
+  "@periodDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "periodDeleteBody": "The term will be removed from your planner. This action cannot be undone.",
+  "periodDeleteActiveBody": "This is your active term. If you delete it, another one of your terms will become active.",
+  "periodDurationDays": "{count, plural, =1{1 day} other{{count} days}}",
+  "@periodDurationDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "periodSaved": "Term saved.",
+  "periodDeleted": "Term deleted.",
+  "periodActivated": "Term activated.",
+  "periodActionError": "We couldn't complete that action. Please try again.",
+  "cancel": "Cancel",
+  "save": "Save",
+  "delete": "Delete",
+  "edit": "Edit",
+  "close": "Close",
+  "genericError": "We couldn't save that change. What you had before is untouched.",
+  "subjectsTitle": "Your subjects",
+  "subjectsSubtitle": "Organize your subjects with color, teacher, and term.",
+  "subjectNewButton": "New subject",
+  "subjectEmptyTitle": "No subjects yet",
+  "subjectEmptyBody": "Add your first subject to start organizing schedules, tasks, and grades.",
+  "subjectEmptyAction": "Create first subject",
+  "subjectFormCreateTitle": "New subject",
+  "subjectFormCreateSubtitle": "It will be saved in your active term.",
+  "subjectFormEditTitle": "Edit subject",
+  "subjectFormEditSubtitle": "Change the name, teacher, or color.",
+  "subjectName": "Name",
+  "subjectNameHint": "e.g. Calculus I",
+  "subjectNameRequired": "Enter a name for the subject.",
+  "subjectNameTooLong": "The name cannot exceed 120 characters.",
+  "subjectNameDuplicate": "You already have a subject with that name in this term.",
+  "subjectTeacher": "Teacher (optional)",
+  "subjectTeacherHint": "e.g. Dr. Laura Gomez",
+  "subjectColor": "Color",
+  "subjectSaved": "Subject saved.",
+  "subjectDeleted": "Subject deleted.",
+  "subjectInUse": "Cannot delete: it has classes, tasks, or records linked to it.",
+  "subjectDeleteTitle": "Delete “{name}”?",
+  "@subjectDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "subjectDeleteBody": "The subject will be removed from your planner. Linked classes and items must be deleted or moved first.",
+  "subjectNoPeriod": "Create or activate a term before adding subjects.",
+  "subjectNoTeacher": "No teacher assigned",
+  "subjectOptionsTooltip": "Subject options",
+  "subjectCardClasses": "{count, plural, =0{No classes} =1{1 class} other{{count} classes}}",
+  "@subjectCardClasses": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "subjectCardPending": "{count, plural, =0{No pending items} =1{1 pending} other{{count} pending}}",
+  "@subjectCardPending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sidebarMoreSubjects": "+{count} more",
+  "@sidebarMoreSubjects": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scheduleSubtitle": "Organize your classes in day, week, and month views.",
+  "scheduleNewButton": "New class",
+  "classNoSubjects": "Create a subject first to add classes.",
+  "classEmptyTitle": "Your schedule is empty",
+  "classEmptyBody": "Add your classes with day, time, and room to see them here.",
+  "classEmptyAction": "Add first class",
+  "scheduleViewDay": "Day",
+  "scheduleViewWeek": "Week",
+  "scheduleViewMonth": "Month",
+  "scheduleEditHint": "Tap a block to edit or delete it.",
+  "scheduleHourLabel": "{hour}:00",
+  "@scheduleHourLabel": {
+    "placeholders": {
+      "hour": {
+        "type": "int"
+      }
+    }
+  },
+  "scheduleNoClassesDay": "You have no classes on this day.",
+  "scheduleTimeRange": "{start} – {end}",
+  "@scheduleTimeRange": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "classFormCreateTitle": "New class",
+  "classFormCreateSubtitle": "It will repeat every week in your schedule.",
+  "classFormEditTitle": "Edit class",
+  "classFormEditSubtitle": "Adjust the subject, day, or time.",
+  "classSubject": "Subject",
+  "classSubjectMissing": "Type or pick a subject for the class.",
+  "classWeekday": "Day",
+  "classStartTime": "Start",
+  "classEndTime": "End",
+  "classRoom": "Room (optional)",
+  "classRoomHint": "e.g. Room 204",
+  "classInvalidTime": "The end time must be later than the start time.",
+  "classOverlap": "It overlaps another class on that day.",
+  "classSaved": "Class saved.",
+  "classDeleted": "Class deleted.",
+  "classDeleteTitle": "Delete this class?",
+  "classDeleteBody": "The class will be removed from your weekly schedule.",
+  "agendaSubtitle": "Tasks, exams, and reminders organized by day.",
+  "agendaEmptyTitle": "Your agenda is clear",
+  "agendaEmptyBody": "Add a task or exam to start planning your deadlines.",
+  "agendaEmptyAction": "Add first item",
+  "agendaFiltersAll": "All",
+  "agendaFilterTasks": "Tasks",
+  "agendaFilterExams": "Exams",
+  "agendaFilterDone": "Completed",
+  "agendaToday": "Today",
+  "agendaTomorrow": "Tomorrow",
+  "agendaOverdueTitle": "Overdue",
+  "agendaOverdueEmpty": "Nothing overdue. You're all caught up.",
+  "agendaRemindersTitle": "Upcoming reminders",
+  "agendaNoReminders": "You have no scheduled reminders.",
+  "agendaReminderHint": "Reminders are stored with you and shown here by date.",
+  "agendaNoMatches": "No items match this filter.",
+  "agendaNoSubject": "No subject",
+  "markDone": "Mark as done",
+  "markPending": "Mark as pending",
+  "kindTask": "Task",
+  "kindExam": "Exam",
+  "kindOther": "Other",
+  "priorityNone": "No priority",
+  "priorityLow": "Low",
+  "priorityMedium": "Medium",
+  "priorityHigh": "High",
+  "assessmentFormCreateTaskTitle": "New task",
+  "assessmentFormCreateExamTitle": "New exam",
+  "assessmentFormEditTitle": "Edit item",
+  "assessmentFormCreateSubtitle": "Add the details and it won't slip your mind.",
+  "assessmentFormEditSubtitle": "Update the date, priority, or grade.",
+  "assessmentKind": "Kind",
+  "assessmentTitle": "Title",
+  "assessmentTitleHint": "e.g. Final history essay",
+  "assessmentTitleRequired": "Enter a title.",
+  "assessmentTitleTooLong": "The title cannot exceed 160 characters.",
+  "assessmentSubject": "Subject",
+  "assessmentSubjectMissing": "Choose a subject.",
+  "assessmentDueDate": "Due date",
+  "assessmentDueTime": "Time",
+  "assessmentAllDay": "All day",
+  "assessmentPriority": "Priority",
+  "assessmentReminder": "Reminder",
+  "reminderNone": "No reminder",
+  "reminderOneHour": "1 hour before",
+  "reminderOneDay": "1 day before",
+  "assessmentGrade": "Grade (optional)",
+  "assessmentGradeHint": "You can add it now or later from the same form.",
+  "assessmentScore": "Score",
+  "assessmentMaxScore": "Max",
+  "assessmentWeight": "Weight",
+  "assessmentInvalidGrade": "Check the grade: it must be a valid number and max and weight must be greater than zero.",
+  "assessmentNotes": "Notes (optional)",
+  "assessmentNotesHint": "Instructions, topics, or study links",
+  "assessmentSaved": "Item saved.",
+  "assessmentDeleted": "Item deleted.",
+  "assessmentDone": "Item completed.",
+  "assessmentPending": "Item marked as pending.",
+  "assessmentOptionsTooltip": "Item options",
+  "assessmentDeleteTitle": "Delete “{title}”?",
+  "@assessmentDeleteTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "assessmentDeleteBody": "The item and its reminders will be removed from your agenda.",
+  "gradesTitle": "Grades",
+  "gradesSubtitle": "Weighted averages per subject and a quick calculator.",
+  "gradesOverall": "Overall average",
+  "gradesGradedItems": "{count, plural, =0{No grades yet} =1{1 graded item} other{{count} graded items}}",
+  "@gradesGradedItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "gradesPerSubject": "Average by subject",
+  "gradesNoGradesTitle": "No grades yet",
+  "gradesNoGradesBody": "Add a score to a task or exam and your weighted average will appear here.",
+  "gradesCalculatorTitle": "Grade calculator",
+  "gradesCalculatorSubtitle": "Try scenarios with a score, max, and weight for each component.",
+  "gradesScore": "Score",
+  "gradesMax": "Max",
+  "gradesWeightLabel": "Weight",
+  "gradesAddComponent": "Add component",
+  "gradesRemoveComponent": "Remove component",
+  "gradesResult": "Result",
+  "gradesNoResult": "Fill in at least one score to see the weighted result.",
+  "attendanceTitle": "Attendance",
+  "attendanceSubtitle": "Track attendance per subject and review your percentages.",
+  "attendanceNoSubjectsTitle": "No subjects to track",
+  "attendanceNoSubjectsBody": "Create a subject and come back here to mark attendance.",
+  "attendanceOverall": "Overall attendance",
+  "attendanceRecords": "{count, plural, =0{No records} =1{1 record} other{{count} records}}",
+  "@attendanceRecords": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "attendanceRate": "Attendance: {rate}%",
+  "@attendanceRate": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "attendanceNoRecords": "No records yet",
+  "attendanceToday": "Today",
+  "attendanceDate": "Attendance date",
+  "attendancePrevDay": "Previous day",
+  "attendanceNextDay": "Next day",
+  "attendancePresent": "Present",
+  "attendanceLate": "Late",
+  "attendanceAbsent": "Absent",
+  "attendanceExcused": "Excused",
+  "attendanceHistory": "Recent history",
+  "attendanceNoHistory": "Once you mark attendance, history will appear here.",
+  "attendanceSaved": "Attendance saved.",
+  "attendanceCleared": "Attendance record cleared.",
+  "attendanceClear": "Clear record",
+  "focusTitle": "Focus timer",
+  "focusSubtitle": "Focus on a task and track your study time.",
+  "focusModeFocus": "Focus",
+  "focusModeShort": "Short break",
+  "focusModeLong": "Long break",
+  "focusStart": "Start",
+  "focusPause": "Pause",
+  "focusResume": "Resume",
+  "focusReset": "Reset",
+  "focusSaveProgress": "Save progress",
+  "focusSubject": "Subject (optional)",
+  "focusNoSubject": "No subject",
+  "focusSessionSaved": "Focus session saved.",
+  "focusProgressSaved": "Progress saved.",
+  "focusMinutesToday": "Minutes today",
+  "focusSessionsCount": "Sessions",
+  "focusHistory": "Recent sessions",
+  "focusHistoryEmpty": "No saved sessions yet.",
+  "focusMinutesShort": "{count} min",
+  "@focusMinutesShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "focusCompletedTitle": "Nice work!",
+  "focusCompletedBody": "We saved your focus session.",
+  "focusBreakHint": "Breaks are not saved as focus sessions.",
+  "focusHint": "Pick a time block and start. You can pause or save your progress.",
+  "dataExportTitle": "Export calendar (.ics)",
+  "dataExportSubtitle": "Download your classes, tasks, and exams for your calendar.",
+  "exportSaved": "Calendar exported to {path}",
+  "@exportSaved": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "exportEmpty": "Your term has no classes or items to export.",
+  "exportError": "Could not export the calendar. Please try again.",
+  "homeClassesTodayTitle": "{count, plural, =0{No classes today} =1{1 class today} other{{count} classes today}}",
+  "@homeClassesTodayTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeClassesTodayBody": "Your schedule for today is clear.",
+  "homeNextClass": "Next class: {subject} at {time}",
+  "@homeNextClass": {
+    "placeholders": {
+      "subject": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "homeWeekDone": "{count, plural, =0{No work logged} =1{1 item completed this week} other{{count} items completed this week}}",
+  "@homeWeekDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeUpcomingSummary": "{count, plural, =0{Nothing pending} =1{1 item pending} other{{count} items pending}}",
+  "@homeUpcomingSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeNextDue": "Next: {title} · {date}",
+  "@homeNextDue": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "rhythmFocus": "{count, plural, =0{No focus sessions} =1{1 focus session} other{{count} focus sessions}}",
+  "@rhythmFocus": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rhythmWeekDone": "{count, plural, =0{No items completed} =1{1 item completed this week} other{{count} items completed this week}}",
+  "@rhythmWeekDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeClassesDoneBody": "Your classes for today are done.",
+  "breaksTitle": "Breaks",
+  "breaksSubtitle": "Holidays and pauses for the active term.",
+  "breaksNewButton": "New break",
+  "breaksFormCreateTitle": "New break",
+  "breaksFormEditTitle": "Edit break",
+  "breaksFormSubtitle": "Classes inside these dates are hidden and excluded from calendar exports.",
+  "breaksNameLabel": "Name",
+  "breaksNameHint": "e.g., Spring break",
+  "breaksStartLabel": "Starts",
+  "breaksEndLabel": "Ends",
+  "breaksNoteLabel": "Note (optional)",
+  "breaksNameRequired": "Enter a name for the break.",
+  "breaksNameTooLong": "The name is too long.",
+  "breaksInvalidRange": "The end date must be on or after the start date.",
+  "breaksSaved": "Break saved.",
+  "breaksDeleted": "Break deleted.",
+  "breaksDeleteTitle": "Delete “{name}”?",
+  "@breaksDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "breaksDeleteBody": "Classes will show again on those dates.",
+  "breaksEmptyTitle": "No breaks yet",
+  "breaksEmptyBody": "Add holidays or pauses to hide your classes on those dates.",
+  "breaksDays": "{count, plural, =1{1 day} other{{count} days}}",
+  "@breaksDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "breaksActiveToday": "You're on a break today: {name}",
+  "@breaksActiveToday": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "notesTitle": "Notes",
+  "notesSubtitle": "Keep ideas, summaries, and files for your subjects.",
+  "notesNewButton": "New note",
+  "notesFormCreateTitle": "New note",
+  "notesFormEditTitle": "Edit note",
+  "notesFormSubtitle": "Stored only on this device.",
+  "notesTitleLabel": "Title",
+  "notesTitleRequired": "Enter a title for the note.",
+  "notesTitleTooLong": "The title is too long.",
+  "notesBodyLabel": "Content",
+  "notesBodyHint": "Write your ideas, summaries, or references…",
+  "notesSubjectLabel": "Subject (optional)",
+  "notesNoSubject": "No subject",
+  "notesSaved": "Note saved.",
+  "notesDeleted": "Note deleted.",
+  "notesDeleteTitle": "Delete “{name}”?",
+  "@notesDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "notesDeleteBody": "Its attachments will also be removed.",
+  "notesEmptyTitle": "No notes yet",
+  "notesEmptyBody": "Create your first note to keep it handy.",
+  "notesFilterAll": "All",
+  "notesAttachmentsTitle": "Attachments ({count})",
+  "@notesAttachmentsTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notesAddAttachment": "Attach file",
+  "notesAttachmentAdded": "File attached.",
+  "notesAttachmentDeleted": "Attachment removed.",
+  "notesAttachmentTooLarge": "The file exceeds the 10 MB limit.",
+  "notesAttachmentEmpty": "The file is empty.",
+  "notesAttachmentSave": "Download",
+  "notesAttachmentSaved": "File saved to {location}.",
+  "@notesAttachmentSaved": {
+    "placeholders": {
+      "location": {
+        "type": "String"
+      }
+    }
+  },
+  "notesAttachmentDeleteTitle": "Delete “{name}”?",
+  "@notesAttachmentDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "notesUpdated": "Updated {date}",
+  "@notesUpdated": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "notesAttachmentPickerError": "Could not open the file picker.",
+  "notesAttachmentFailed": "Could not attach the file.",
+  "notesBodyEmpty": "No content",
+  "groupsTitle": "Study groups",
+  "groupsSubtitle": "Organize teams, meetings, and people for your subjects.",
+  "groupsNewButton": "New group",
+  "groupsFormCreateTitle": "New group",
+  "groupsFormEditTitle": "Edit group",
+  "groupsFormSubtitle": "Stored only on this device.",
+  "groupsNameLabel": "Name",
+  "groupsNameHint": "e.g., Calculus II · team 3",
+  "groupsNameRequired": "Enter a name for the group.",
+  "groupsNameTooLong": "The name is too long.",
+  "groupsDuplicateName": "A group with that name already exists.",
+  "groupsSubjectMissing": "The selected subject is no longer available.",
+  "groupsSubjectLabel": "Subject (optional)",
+  "groupsNoSubject": "No subject",
+  "groupsMeetingLabel": "Meeting (optional)",
+  "groupsMeetingHint": "e.g., Thursday 6:00 PM · Library",
+  "groupsDescriptionLabel": "Description (optional)",
+  "groupsDescriptionHint": "Goal, topics, or group agreements…",
+  "groupsColorLabel": "Color",
+  "groupsSaved": "Group saved.",
+  "groupsDeleted": "Group deleted.",
+  "groupsDeleteTitle": "Delete “{name}”?",
+  "@groupsDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupsDeleteBody": "Its members will also be removed.",
+  "groupsEmptyTitle": "No groups yet",
+  "groupsEmptyBody": "Create a group to organize meetings and people.",
+  "groupsMembersTitle": "Members ({count})",
+  "@groupsMembersTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "groupsNoMembers": "No members yet.",
+  "groupsAddMember": "Add member",
+  "groupsMemberFormTitle": "New member",
+  "groupsMemberNameLabel": "Name",
+  "groupsMemberNameHint": "e.g., Ana",
+  "groupsMemberContactLabel": "Contact (optional)",
+  "groupsMemberContactHint": "Email, username, or phone",
+  "groupsMemberNameRequired": "Enter the member's name.",
+  "groupsMemberNameTooLong": "The name is too long.",
+  "groupsMemberContactTooLong": "The contact is too long.",
+  "groupsMemberSaved": "Member added.",
+  "groupsMemberRemoved": "Member removed.",
+  "groupsRemoveMemberTitle": "Remove “{name}”?",
+  "@groupsRemoveMemberTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupsRemoveMemberBody": "Only removed from this group.",
+  "syncTitle": "Self-hosted sync",
+  "syncSubtitle": "Back up and sync your data with your own server, only when you choose.",
+  "syncPrivacyTitle": "Optional and explicit",
+  "syncPrivacyBody": "StudyBoard never connects to anything on its own. When you sync, a copy of your data is sent to the server you configure; the token stays only on this device.",
+  "syncConnectionSection": "Sync server",
+  "syncUrlLabel": "Server URL",
+  "syncUrlHint": "https://my-server.example/studyboard",
+  "syncTokenLabel": "Token (optional)",
+  "syncTokenHint": "Sent as Bearer when provided",
+  "syncShowToken": "Show",
+  "syncHideToken": "Hide",
+  "syncNow": "Sync now",
+  "syncProbe": "Test connection",
+  "syncClear": "Clear configuration",
+  "syncWorking": "Connecting to the server…",
+  "syncLastSync": "Last sync: {date}",
+  "@syncLastSync": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "syncProbeFound": "Connection OK. The server already has a copy.",
+  "syncProbeEmpty": "Connection OK. The server has no data yet.",
+  "syncResultSummary": "Sync complete: {downloaded} received and {uploaded} sent.",
+  "@syncResultSummary": {
+    "placeholders": {
+      "downloaded": {
+        "type": "int"
+      },
+      "uploaded": {
+        "type": "int"
+      }
+    }
+  },
+  "syncDone": "Data synced.",
+  "syncCleared": "Sync configuration cleared.",
+  "syncClearTitle": "Clear sync configuration?",
+  "syncClearBody": "The URL, token, and last-sync date will be removed from this device. Your local data is not touched.",
+  "syncErrorNotConfigured": "Enter a valid http(s) URL.",
+  "syncErrorUnauthorized": "The server rejected the token.",
+  "syncErrorNetwork": "Could not connect to the server.",
+  "syncErrorServer": "The server responded with an error.",
+  "syncErrorInvalidResponse": "The server response is not valid.",
+  "syncErrorFormat": "The remote copy has an incompatible format.",
+  "syncErrorLocal": "Could not apply the synced data.",
+  "syncHelpTitle": "How does it work?",
+  "syncHelpBody": "It uses the project's GET/PUT protocol with the reference server tools/studyboard_sync_server.py or any compatible service. Rows merge by id and updated_at, and deletions propagate.",
+  "moduleAiScan": "Scan schedule with AI",
+  "moduleSync": "Self-hosted sync",
+  "dataSyncTitle": "Self-hosted sync",
+  "dataSyncSubtitle": "Connect your own server and sync when you choose.",
+  "dataAiScanTitle": "Scan schedule with AI",
+  "dataAiScanSubtitle": "Use your own key to import classes from an image.",
+  "dataGroupsTitle": "Study groups",
+  "dataGroupsSubtitle": "Organize teams, meetings, and members.",
+  "scanTitle": "Scan schedule with AI",
+  "scanSubtitle": "Turn a photo or screenshot of your timetable into classes, using your own key.",
+  "scanPrivacyTitle": "Your key, your provider",
+  "scanPrivacyBody": "The image and key are only sent to the endpoint you configure. The key is stored on this device and is not shared with StudyBoard.",
+  "scanConfigSection": "AI provider",
+  "scanEndpointLabel": "OpenAI-compatible endpoint",
+  "scanEndpointHint": "https://api.openai.com/v1",
+  "scanModelLabel": "Model",
+  "scanModelHint": "gpt-4o-mini",
+  "scanApiKeyLabel": "API key",
+  "scanApiKeyHint": "sk-…",
+  "scanSaveConfig": "Save configuration",
+  "scanConfigSaved": "AI configuration saved.",
+  "scanImageSection": "Timetable image",
+  "scanNoImageHint": "Choose a PNG, JPG, or WebP image of your timetable. It is only analyzed when you press “Analyze”.",
+  "scanPickImage": "Choose image",
+  "scanChangeImage": "Change image",
+  "scanAnalyze": "Analyze",
+  "scanWorking": "Analyzing the image…",
+  "scanPreviewSection": "Detected classes ({count})",
+  "@scanPreviewSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanPreviewSubtitle": "They will be imported into “{period}”.",
+  "@scanPreviewSubtitle": {
+    "placeholders": {
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "scanNoPeriodHint": "Create an active period to import classes.",
+  "scanImportButton": "Import {count} classes",
+  "@scanImportButton": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanNoClasses": "No classes were detected in the image.",
+  "scanImportSummary": "Imported {imported} classes and skipped {skipped}. New subjects: {subjects}.",
+  "@scanImportSummary": {
+    "placeholders": {
+      "imported": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      },
+      "subjects": {
+        "type": "int"
+      }
+    }
+  },
+  "scanHelpTitle": "How it works",
+  "scanHelpBody": "The image is sent to your chosen model with an OpenAI-compatible chat request. Detected classes are shown before importing; missing subjects are created automatically and overlapping blocks are skipped.",
+  "scanErrorMissingKey": "Enter your API key to continue.",
+  "scanErrorInvalidEndpoint": "The endpoint is not a valid http(s) URL.",
+  "scanErrorImageTooLarge": "The image exceeds the 12 MB limit.",
+  "scanErrorEmptyImage": "The image is empty.",
+  "scanErrorNoImage": "Choose an image first.",
+  "scanErrorPicker": "Could not open the file picker.",
+  "scanErrorNetwork": "Could not connect to the AI provider.",
+  "scanErrorUnauthorized": "The provider rejected the API key.",
+  "scanErrorRateLimited": "The provider rate-limited the request. Try again later.",
+  "scanErrorServer": "The provider responded with an error.",
+  "scanErrorInvalidResponse": "The model response could not be parsed.",
+  "scanErrorNoPeriod": "Create an active period before importing.",
+  "scanErrorImport": "Could not import the classes.",
+  "gradesCompareButton": "Compare terms",
+  "compareTitle": "Compare terms",
+  "compareSubtitle": "Compare your overall and per-subject averages across terms.",
+  "compareRefresh": "Refresh",
+  "compareLoadErrorTitle": "Could not load the comparison",
+  "compareLoadErrorBody": "Try refreshing the page to recalculate the averages.",
+  "compareRetry": "Retry",
+  "compareNoGradesTitle": "No grades to compare yet",
+  "compareNoGradesBody": "Record grades in your subjects and you will see the comparison across terms here.",
+  "compareGoToGrades": "Go to Grades",
+  "compareOnePeriodHint": "Only one term has grades. Add grades in another term to compare.",
+  "compareOverallTitle": "Overall average by term",
+  "compareSubjectsTitle": "Comparison by subject",
+  "compareSubjectsSubtitle": "Weighted averages using the same formula as Grades.",
+  "compareNoSubjects": "There are no graded subjects in these terms.",
+  "compareSubjectColumn": "Subject",
+  "compareBestBadge": "Best average",
+  "compareActiveBadge": "Active",
+  "classSubjectHint": "Type or pick a subject",
+  "classSubjectExisting": "Existing subjects",
+  "classSubjectCreateHint": "Subject “{name}” will be created.",
+  "@classSubjectCreateHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "classWeekdays": "Days",
+  "classWeekdaysHint": "Pick one or more days.",
+  "classWeekdayMissing": "Pick at least one day for the class.",
+  "classOverlapOnDays": "It overlaps another class on: {days}.",
+  "@classOverlapOnDays": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "dataPdfImportTitle": "Import schedule from PDF",
+  "dataPdfImportSubtitle": "Load your classes from your institution's timetable PDF.",
+  "pdfImportTitle": "Import schedule from PDF",
+  "pdfImportSubtitle": "Choose your timetable PDF (BUAP or any institution) and load its classes into Schedule.",
+  "pdfImportPrivacyTitle": "Local processing",
+  "pdfImportPrivacyBody": "The PDF is read on your device to extract classes. It is not uploaded to any server and does not need a connection.",
+  "pdfImportFileSection": "PDF file",
+  "pdfImportNoFileHint": "Choose a PDF with selectable text: your faculty's official timetable, an exported capture or the file your institution shared with you.",
+  "pdfImportPick": "Choose PDF",
+  "pdfImportChange": "Change PDF",
+  "pdfImportWorking": "Analyzing timetable…",
+  "pdfImportPreviewSection": "Detected classes ({count})",
+  "@pdfImportPreviewSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pdfImportSectionLabel": "Timetable section",
+  "pdfImportAllSections": "All",
+  "pdfImportImportButton": "Import {count} classes",
+  "@pdfImportImportButton": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pdfImportNoClasses": "No classes were found in this PDF. If it is a scanned image, use “Scan schedule with AI”.",
+  "pdfImportHelpTitle": "How it works",
+  "pdfImportHelpBody": "StudyBoard reads the PDF text on your device and recognizes day/time lists, BUAP schedules with day codes and tables with Monday–Friday columns. Review the preview, pick a section if the PDF contains several and remove any classes you do not need before importing.",
+  "pdfImportErrorEmpty": "The file is empty.",
+  "pdfImportErrorTooLarge": "The PDF exceeds the 20 MB limit.",
+  "pdfImportErrorNotPdf": "The file is not a valid PDF.",
+  "pdfImportErrorTooManyPages": "The PDF has too many pages (40 max).",
+  "pdfImportErrorUnreadable": "The PDF could not be read. It may be damaged or password-protected.",
+  "pdfImportErrorNoText": "This PDF has no selectable text (it looks scanned). Use “Scan schedule with AI” to import it from an image.",
+  "pdfImportErrorPicker": "Could not open the file picker.",
+  "pdfImportErrorUnknown": "The PDF could not be analyzed.",
+  "pdfImportErrorNoPeriod": "Create an active period before importing.",
+  "pdfImportErrorImport": "The classes could not be imported.",
+  "retry": "Retry",
+  "screenLoadError": "This screen could not be loaded. Check your connection and try again."
+}
